@@ -200,7 +200,7 @@ body{font-weight:500;-webkit-font-smoothing:antialiased}
 .gift .note{font:600 12px var(--label);letter-spacing:.3em;text-transform:uppercase;color:var(--wine);text-align:center}
 .env{position:relative;width:min(92vw,560px);aspect-ratio:1.45/1;max-width:100%;perspective:1400px}
 .env .back,.env .front,.env .flap,.env .sheet{position:absolute;inset:0}
-.env .back{background:#EFE6D3;border:11px solid transparent;border-image:repeating-linear-gradient(-45deg,#B22234 0 14px,#FFFFFF 14px 22px,#2B3A75 22px 36px,#FFFFFF 36px 44px) 11;box-shadow:0 24px 50px rgba(31,51,84,.28)}
+.env .back{background:#EFE6D3;border:11px solid transparent;border-image:repeating-linear-gradient(-45deg,#A3162B 0 14px,#FFFFFF 14px 22px,#1F5A35 22px 36px,#FFFFFF 36px 44px) 11;box-shadow:0 24px 50px rgba(31,51,84,.28)}
 .env .sheet{inset:7% 6% 10%;background:var(--paper);border-radius:3px;display:grid;place-items:center;transition:transform .9s cubic-bezier(.2,.7,.2,1) .55s;box-shadow:0 2px 8px rgba(0,0,0,.08)}
 .env .sheet span{font-family:var(--display);font-weight:800;font-size:clamp(24px,6.4vw,42px);line-height:1.05;color:var(--rose);text-align:center;display:grid;gap:6px}
 .env .sheet span small{font-family:var(--display);font-style:normal;font-weight:800;font-size:clamp(17px,4.6vw,23px);line-height:1.3;max-width:32ch;justify-self:center;color:var(--rose)}
@@ -215,11 +215,11 @@ body{font-weight:500;-webkit-font-smoothing:antialiased}
 .env .sheet .tyfs{font-family:var(--display);font-style:normal;font-weight:800;font-size:clamp(17px,4.6vw,23px);line-height:1.3;color:var(--rose);margin-top:2px}
 .gift .hint{transition:opacity .4s ease}
 .gift.opening .hint{opacity:0}
-.env .front{background:linear-gradient(160deg,#F7F0E1,#EADFC8);border:11px solid transparent;border-top:0;border-image:repeating-linear-gradient(-45deg,#B22234 0 14px,#FFFFFF 14px 22px,#2B3A75 22px 36px,#FFFFFF 36px 44px) 11;clip-path:polygon(0 38%,50% 72%,100% 38%,100% 100%,0 100%);z-index:3}
-.env .flap{background:repeating-linear-gradient(-45deg,#B22234 0 14px,#FFFFFF 14px 22px,#2B3A75 22px 36px,#FFFFFF 36px 44px) top/100% 11px no-repeat,linear-gradient(180deg,#F3EAD7,#E4D7BC);clip-path:polygon(0 0,100% 0,50% 66%);transform-origin:top center;transition:transform .7s ease .25s;z-index:4;border-radius:6px 6px 0 0;filter:drop-shadow(0 4px 4px rgba(0,0,0,.12))}
+.env .front{background:linear-gradient(160deg,#F7F0E1,#EADFC8);border:11px solid transparent;border-top:0;border-image:repeating-linear-gradient(-45deg,#A3162B 0 14px,#FFFFFF 14px 22px,#1F5A35 22px 36px,#FFFFFF 36px 44px) 11;clip-path:polygon(0 38%,50% 72%,100% 38%,100% 100%,0 100%);z-index:3}
+.env .flap{background:repeating-linear-gradient(-45deg,#A3162B 0 14px,#FFFFFF 14px 22px,#1F5A35 22px 36px,#FFFFFF 36px 44px) top/100% 11px no-repeat,linear-gradient(180deg,#F3EAD7,#E4D7BC);clip-path:polygon(0 0,100% 0,50% 66%);transform-origin:top center;transition:transform .7s ease .25s;z-index:4;border-radius:6px 6px 0 0;filter:drop-shadow(0 4px 4px rgba(0,0,0,.12))}
 .env .rv,.env .rh{position:absolute;z-index:5;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .6s ease,opacity .6s ease}
-.env .rv{top:0;bottom:0;left:calc(50% - 22px);width:44px;background:var(--ribbon)}
-.env .rh{left:0;right:0;top:calc(46% - 20px);height:40px;background:linear-gradient(180deg,#2F5A3A 0 9%,#F4F1EA 9% 10.6%,#34476A 10.6% 31.3%,#F4F1EA 31.3% 32.5%,#2B2B2B 32.5% 35.2%,#F4F1EA 35.2% 36.4%,#962F3C 36.4% 62.8%,#F4F1EA 62.8% 64.3%,#76B7B0 64.3% 67%,#F4F1EA 67% 68.5%,#9D757D 68.5% 88.4%,#F4F1EA 88.4% 90.1%,#C8A43C 90.1% 100%)}
+.env .rv{top:0;bottom:0;left:calc(50% - 22px);width:44px;background:linear-gradient(90deg,#1F5A35 0 12%,#F4EBD6 12% 14%,#C9A23F 14% 22%,#F4EBD6 22% 24%,#A3162B 24% 76%,#F4EBD6 76% 78%,#C9A23F 78% 86%,#F4EBD6 86% 88%,#1F5A35 88% 100%)}
+.env .rh{left:0;right:0;top:calc(46% - 20px);height:40px;background:linear-gradient(180deg,#1F5A35 0 12%,#F4EBD6 12% 14%,#C9A23F 14% 22%,#F4EBD6 22% 24%,#A3162B 24% 76%,#F4EBD6 76% 78%,#C9A23F 78% 86%,#F4EBD6 86% 88%,#1F5A35 88% 100%)}
 .bow{position:absolute;z-index:6;left:50%;top:46%;width:min(58vw,270px);transform:translate(-50%,-50%);background:none;border:0;padding:0;cursor:pointer;transition:transform .6s cubic-bezier(.5,-.3,.6,1),opacity .5s ease}
 .bow svg{width:100%;height:auto;display:block;filter:drop-shadow(0 6px 8px rgba(0,0,0,.3))}
 .bow img{position:absolute;left:50%;top:42%;width:34%;transform:translateX(-50%);filter:drop-shadow(0 4px 6px rgba(0,0,0,.35))}
@@ -236,6 +236,7 @@ body{font-weight:500;-webkit-font-smoothing:antialiased}
 .gift.fade{opacity:0;transition:opacity .5s ease}
 .issue.rise{animation:rise .8s ease both}
 @keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.gift .note,.gift .signature,.gift .sigtitle,.env .sheet span,.env .sheet .ttl,.env .sheet .wel,.env .sheet .tyfs,.env .sheet span small{color:#A3162B}
 @media (prefers-reduced-motion:reduce){.gift *, .issue.rise{transition:none!important;animation:none!important}}
 
 @media (max-width:820px){
@@ -412,20 +413,20 @@ body{font-weight:500;-webkit-font-smoothing:antialiased}
 
 <audio id="song" src="soldier-girl.mp3" loop preload="auto"></audio>
 <button class="music" id="music" type="button" hidden aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18.5a3 3 0 1 1-2-2.83V5l12-2v12.5a3 3 0 1 1-2-2.83V7.4L9 8.73z"/></svg><span>Play Soldier Girl</span></button>
-<section class="gift" id="gift" aria-label="Your issue of The Valor Weekly">
+<section class="gift" id="gift" aria-label="Your Christmas edition of The Valor Magazine">
 
-  <p class="note">Your Fall Issue Has Arrived</p>
+  <p class="note">Your Christmas Edition Has Arrived</p>
   <div class="env">
     <div class="back"></div>
-    <div class="sheet"><span><b class="wel">Welcome to</b><b class="ttl">The Valor Weekly</b><em class="tyfs">Thank you for your service</em><small>Because she served<br>She deserves a place to call Home</small></span></div>
+    <div class="sheet"><span><b class="wel">Welcome to</b><b class="ttl">The Valor Magazine</b><em class="tyfs">Merry Christmas and Happy New Year</em><small>Because she served<br>She deserves a place to call Home</small></span></div>
     <div class="front"></div>
     <div class="flap"></div>
     <div class="rv"></div>
     <div class="rh"></div>
-    <button class="bow" id="bow" type="button" aria-label="Untie the bow and open The Valor Weekly">
+    <button class="bow" id="bow" type="button" aria-label="Untie the bow and open The Valor Magazine">
       <svg viewBox="0 0 240 170" aria-hidden="true">
         <defs>
-          <linearGradient id="ribL" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2F5A3A"/><stop offset=".09" stop-color="#2F5A3A"/><stop offset=".09" stop-color="#F4F1EA"/><stop offset=".11" stop-color="#F4F1EA"/><stop offset=".11" stop-color="#34476A"/><stop offset=".31" stop-color="#34476A"/><stop offset=".31" stop-color="#F4F1EA"/><stop offset=".33" stop-color="#F4F1EA"/><stop offset=".33" stop-color="#2B2B2B"/><stop offset=".36" stop-color="#2B2B2B"/><stop offset=".36" stop-color="#962F3C"/><stop offset=".63" stop-color="#962F3C"/><stop offset=".63" stop-color="#F4F1EA"/><stop offset=".65" stop-color="#F4F1EA"/><stop offset=".65" stop-color="#76B7B0"/><stop offset=".68" stop-color="#76B7B0"/><stop offset=".68" stop-color="#9D757D"/><stop offset=".89" stop-color="#9D757D"/><stop offset=".89" stop-color="#F4F1EA"/><stop offset=".91" stop-color="#F4F1EA"/><stop offset=".91" stop-color="#C8A43C"/><stop offset="1" stop-color="#C8A43C"/></linearGradient>
+          <linearGradient id="ribL" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1F5A35"/><stop offset="0.12" stop-color="#1F5A35"/><stop offset="0.12" stop-color="#F4EBD6"/><stop offset="0.14" stop-color="#F4EBD6"/><stop offset="0.14" stop-color="#C9A23F"/><stop offset="0.22" stop-color="#C9A23F"/><stop offset="0.22" stop-color="#F4EBD6"/><stop offset="0.24" stop-color="#F4EBD6"/><stop offset="0.24" stop-color="#A3162B"/><stop offset="0.76" stop-color="#A3162B"/><stop offset="0.76" stop-color="#F4EBD6"/><stop offset="0.78" stop-color="#F4EBD6"/><stop offset="0.78" stop-color="#C9A23F"/><stop offset="0.86" stop-color="#C9A23F"/><stop offset="0.86" stop-color="#F4EBD6"/><stop offset="0.88" stop-color="#F4EBD6"/><stop offset="0.88" stop-color="#1F5A35"/><stop offset="1" stop-color="#1F5A35"/></linearGradient>
           <linearGradient id="ribR" href="#ribL" x1="1" y1="0" x2="0" y2="1"/>
           <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".25"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
         </defs>
@@ -443,7 +444,7 @@ body{font-weight:500;-webkit-font-smoothing:antialiased}
   </div>
   <p class="signature">Lena Goodman</p>
   <p class="sigtitle">Founder</p>
-  <p class="hint">Tap the bow to open your issue</p>
+  <p class="hint">Tap the bow to open your magazine</p>
 </section>
 
 <div class="envelope issue" id="issue" hidden><div class="paper">
@@ -458,392 +459,385 @@ body{font-weight:500;-webkit-font-smoothing:antialiased}
 <div class="band" role="presentation"></div>
 
 <section class="cover">
-  <div class="copy">
-    <p class="eyebrow">The Holiday Issue</p>
-    <h2 class="pinkhead">Time to Shine<br>The Holiday Season Is Here</h2>
-    <p class="dek">A December celebration of faith, sisterhood, style and the year ahead</p>
-    <ul class="contents" aria-label="In this issue">
-      <li>A Letter From Our Founder</li>
-      <li>Valor Sisters Corner</li>
-      <li>Sister Check</li>
-      <li>Resource Connection Hub</li>
-      <li>Self Care, Wellness and Beauty</li>
-      <li>The Party Edit</li>
-      <li>The Valor Playlist</li>
-      <li>Holiday Recipes</li>
-      <li>The Valor Gift Guide</li>
-      <li>Ring In 2027</li>
-      <li>Events Near You</li>
-    </ul>
-  </div>
-  <figure class="photo a-cover has-img cover-square" style="margin:0">
-    <img src="img/e6-cover-blue-gown.jpg" alt="A woman in an elegant navy satin gown standing in profile" style="object-position:50% 12%">
-    <figcaption>Time to Shine</figcaption>
-  </figure>
-</section>
-
-<article class="letter inner" id="founder">
-  <p class="eyebrow">From Our Founder</p>
-  <h3>Welcome to the Season of Sisterhood</h3>
-  <p>Dearest Valor Family,</p>
-  <p class="first">Have we got news for you!</p>
-  <figure class="founder"><img src="img/e6-living-room-tree.jpg" alt="A glowing Christmas tree surrounded by wrapped gifts in a warm living room" style="aspect-ratio:auto;object-fit:contain"></figure>
-  <p>It is Christmas time and we are delighted to bring you a full monthly edition from your Valor Magazine team. This is the season to bring out all things new and leave the old behind. Please allow us to introduce The Valor Magazine, First Edition.</p>
-  <p>December is here and the season of lights has begun. This is a month for gathering, giving and celebrating the women who stand beside us. It can also be a lonely season for some of our sisters. Please keep reaching out to one another.</p>
-  <p>Inside you will find the season&rsquo;s trends, our first Valor Book Club selection, our favorite picks, ways to shine at holiday gatherings, recipes to share and ideas to welcome the new year with intention.</p>
-  <p>This space was created for you. If there is a story you would love to read or a topic you would like us to explore please send your suggestion to <span class="mail">contact@militarywomenofvalor.org</span>. Every suggestion will be thoughtfully considered. If we feature your idea you will hear from us within 7 to 14 days.</p>
-  <p>Merry Christmas and Happy New Year.</p>
-  <p>With gratitude,</p>
-  <p>Lena Goodman<br>Founder &middot; Military Women of Valor</p>
-</article>
-
-<section class="sisters" id="sisters">
-  <div class="inner">
-    <div class="stormcheck">
-      <p class="eyebrow">Salute</p>
-      <h3>Two Birthdays to Celebrate</h3>
-      <p>The National Guard turns 390 on Sunday December 13. It traces its roots to December 13, 1636, when the Massachusetts colonial militia formed three regiments.</p>
-      <p>The Space Force, our nation's newest branch, marks seven years on Sunday December 20. It was established on December 20, 2019.</p>
-      <p class="tw"><b>This week:</b> Send a birthday note to a sister who served in the Guard or the Space Force and thank her for her service.</p>
-    </div>
-
-    <div class="section-head">
-      <p class="eyebrow">Valor Sisters Corner</p>
-      <h3>Valor Sisters <em>Corner</em></h3>
-      <p>Sisters helping sisters every step of the way</p>
-    </div>
-    <figure class="sisbanner"><img src="img/e6-winter-hats.jpg" alt="Three smiling women in knit hats and scarves in the snow" loading="lazy"></figure>
-    <ol class="sislist">
-      <li><h4>Make Room at the Table</h4><p>The holidays can feel crowded for some and empty for others. An open seat at your table can mean everything to a woman who would otherwise spend the day alone.</p><p class="tw"><b>This week:</b> Ask one sister about her holiday plans and invite her if she has none.</p></li>
-      <li><h4>Give the Gift of Time</h4><p>The best present is often an afternoon together. A shared coffee, a phone call or help wrapping gifts says more than anything in a box.</p><p class="tw"><b>This week:</b> Offer one sister an hour of your time.</p></li>
-      <li><h4>Honor the Empty Chair</h4><p>Many sisters miss someone during the holidays. A parent, a spouse or a battle buddy may be gone. Saying their name and sharing a memory can bring comfort.</p><p class="tw"><b>This week:</b> Ask a sister about someone she misses and listen to her story.</p></li>
-      <li><h4>Celebrate Each Other</h4><p>A new job, a degree, a recovery or simply getting through a hard season deserves to be celebrated.</p><p class="tw"><b>This week:</b> Send a sister a note celebrating something she did this year.</p></li>
-    </ol>
-    <p class="risebar">When one sister rises we all rise</p>
-
-    <div class="features sisfeatures">
-      <article class="feature wide stack">
-        <figure class="photo a-sister has-img fullpic" style="margin:0"><img src="img/e5-sistercheck.jpg" alt="Two women talking on a couch with mugs in hand" loading="lazy"></figure>
-        <div class="text"><p class="tag">Sister Check</p><h4>We Got Your Six</h4>
-          <p>The holidays are full of music and lights but they can also bring stress, grief and loneliness. Many women who served feel the weight of this season more than they show.</p>
-          <p>This week check on a sister who may be carrying a heavy heart. Send a text that says <i>I was thinking of you. Can we get together this week?</i> Then follow through.</p>
-          <div class="crisisbox"><p class="cb-label">If you or a sister needs to talk right now</p><p class="cb-title">Veterans Crisis Line</p><p><a class="tap" href="tel:988">Dial 988 then press 1</a>. <a class="tap" href="sms:838255">Text 838255</a>. Available 24 hours a day. You do not need to be enrolled in VA care.</p></div></div>
-      </article>
-    </div>
-
-    <div class="hubnews">
-      <p class="eyebrow">Resource Connection Hub</p>
-      <h3>VA and Military News This Month</h3>
-      <ul>
-        <li><b>Painting with sisters.</b> Women Veterans gathered at the Raleigh Vet Center in North Carolina for an evening of painting and conversation. It is a lovely idea to bring home to your own circle of sisters.</li>
-        <li><b>Help adapting your home.</b> VA Specially Adapted Housing grants help eligible Veterans with certain service connected disabilities buy, build or modify a home for accessibility. The grant can be used up to six times.</li>
-        <li><b>Community care at record levels.</b> VA paid a record $44.8 billion for Veterans' care with community providers in fiscal year 2026. Pennsylvania was among the top ten states at $1.5 billion.</li>
-        <li><b>A reminder for women Veterans.</b> Enrolled women Veterans can book VA gynecology appointments directly. No referral from primary care is needed.</li>
-        <li><b>Shop the exchanges online.</b> Honorably discharged Veterans can shop the military exchange websites. Verify your eligibility once and shop all four exchanges. Uniforms, alcohol and tobacco are not included.</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<div class="inner">
-  <div class="features">
-    <article class="feature">
-      <figure class="photo a-beauty has-img fullpic" style="margin:0"><img src="img/e6-cream-sweater.jpg" alt="A woman in a cream sweater holding a mug beside a Christmas tree" loading="lazy" style="object-position:50% 30%"></figure>
-      <div class="text"><p class="tag">Self Care</p><h4>Protect Your Peace This Season</h4>
-        <p>The holidays bring invitations, shopping lists and long to do lists. Protecting your peace is not selfish. It keeps you strong for the people you love.</p>
-        <ul><li>Say no to one thing that drains you.</li><li>Set a holiday budget and keep to it.</li><li>Schedule one quiet evening each week just for you.</li><li>Step outside for ten minutes of fresh air each day.</li><li>Keep a short gratitude list by your bed.</li></ul>
-        <p>You cannot pour from an empty cup.</p></div>
-    </article>
-    <article class="feature">
-      <figure class="photo a-walk has-img fullpic" style="margin:0"><img src="img/e6-light-arch.jpg" alt="Two women in winter hats talking beneath a glowing arch of holiday lights" loading="lazy"></figure>
-      <div class="text"><p class="tag">Wellness</p><h4>Stay Well Through the Holidays</h4>
-        <p>Cold weather, rich food and busy schedules can wear you down. A few steady habits will keep you feeling your best.</p>
-        <ul><li>Wash your hands often during cold and flu season.</li><li>Keep moving with a short daily walk.</li><li>Drink water between holiday treats.</li><li>Protect your sleep with a regular bedtime.</li><li>Talk with your doctor about seasonal vaccines.</li></ul>
-        <p>Small steps add up to a healthier new year.</p></div>
-    </article>
-
-    <article class="feature wide">
-      <figure class="photo a-food has-img fullpic" style="margin:0"><img src="img/e6-cookies.jpg" alt="Cranberry oatmeal cookies with pecans on a white plate" loading="lazy"></figure>
-      <div class="text"><p class="tag">Healthy Food</p><h4>Cranberry Orange Oatmeal Cookies</h4>
-        <p class="lede">A lighter cookie for your sisters cookie swap. It makes about 24 cookies.</p>
-        <div class="recipe">
-          <div><h5>You Will Need</h5><ul><li>1 1/2 cups old fashioned oats</li><li>1 cup whole wheat flour</li><li>1 teaspoon baking soda</li><li>1 teaspoon cinnamon</li><li>1/4 teaspoon salt</li><li>1/2 cup unsalted butter, softened</li><li>1/2 cup brown sugar</li><li>1 large egg</li><li>1 teaspoon vanilla extract</li><li>Zest of 1 orange</li><li>3/4 cup dried cranberries</li><li>1/2 cup chopped pecans, optional</li></ul></div>
-          <div><h5>Method</h5><ol><li>Heat the oven to 350 degrees and line two baking sheets with parchment.</li><li>Whisk the oats, flour, baking soda, cinnamon and salt in a bowl.</li><li>Beat the butter and brown sugar until creamy. Beat in the egg, vanilla and orange zest.</li><li>Stir in the dry mix. Then stir in the cranberries and pecans.</li><li>Drop tablespoons of dough 2 inches apart.</li><li>Bake for 10 to 12 minutes until golden at the edges. Cool for 5 minutes on the sheet.</li></ol></div>
-        </div></div>
-    </article>
-
-    <article class="feature">
-      <figure class="photo a-beauty has-img" style="margin:0"><img src="img/rackelle-beauty.jpg" alt="Rackelle, Veteran aesthetician, smiling in a pink blazer" loading="lazy" style="object-position:50% 25%"></figure>
-      <div class="text"><p class="tag">Beauty</p><h4>Beauty by Rackelle</h4>
-        <p class="byline">Veteran Aesthetician</p>
-        <p class="lede">Holiday Party Glow. A few simple steps will keep your look radiant from the first toast to the last dance.</p>
-        <ul><li>Prep your skin with a gentle scrub and a rich moisturizer.</li><li>Add a touch of highlighter on your cheekbones.</li><li>Choose one statement. A bold red lip or a shimmering eye.</li><li>Finish with setting spray so your look lasts all night.</li><li>Keep blotting papers and lipstick in your purse.</li></ul></div>
-    </article>
-    <article class="feature">
-      <figure class="photo a-fashion has-img fullpic" style="margin:0"><img src="img/e6-light-ornament.jpg" alt="A woman in a cream coat standing before a giant glowing ornament of lights" loading="lazy" style="object-position:50% 60%"></figure>
-      <div class="text"><p class="tag">Fashion</p><h4>Festive Looks for Every Budget</h4>
-        <p>Holiday style does not have to cost a fortune. A few smart pieces can carry you from the office party to church to a night out with your sisters.</p>
-        <ul><li>A little black dress or a velvet top</li><li>One sparkly piece such as a sequin skirt, jacket or clutch</li><li>Jewel tones like emerald, ruby and sapphire</li><li>Statement earrings to dress up any outfit</li></ul>
-        <p>Shop your closet first and swap pieces with a sister.</p></div>
-    </article>
-
-    <article class="feature wide">
-      <figure class="photo a-music has-img ph-ada" style="margin:0"><img src="img/ada.jpg" alt="Ada Tate with her guitar" loading="lazy" style="object-position:50% 30%"></figure>
-      <div class="text"><p class="tag">Music</p><h4>The Valor Playlist with Ada Tate</h4>
-        <p class="byline">Ada Tate &middot; Navy Veteran &middot; Singer, Songwriter and Producer</p>
-        <p class="lede">Our music pages celebrate Ada Tate, a classically trained vocalist, United States Navy Veteran and founder of ALYT Production.</p>
-        <p>This month Ada shares five classics to fill your home with the sound of Christmas.</p>
-        <ol class="playlist">
-          <li><span><i>This Christmas</i><small>Donny Hathaway</small></span></li>
-          <li><span><i>Silent Night</i><small>The Temptations</small></span></li>
-          <li><span><i>Winter Wonderland</i><small>Ella Fitzgerald</small></span></li>
-          <li><span><i>Santa Baby</i><small>Eartha Kitt</small></span></li>
-          <li><span><i>Joy to the World</i><small>Whitney Houston</small></span></li>
-        </ol></div>
-    </article>
-
-    <article class="feature">
-      <figure class="photo a-travel has-img fullpic" style="margin:0"><img src="img/e6-market-stall.jpg" alt="A smiling woman in a knit hat at a holiday market stall filled with ornaments" loading="lazy"></figure>
-      <div class="text"><p class="tag">Travel</p><h4>A Holiday Market Day</h4>
-        <p>Holiday markets across our region are filled with handmade gifts, warm drinks and twinkling lights. A market day with your sisters is a festive way to shop small and make memories.</p>
-        <p>Wear comfortable shoes and set a budget before you go.</p></div>
-    </article>
-    <article class="feature">
-      <figure class="photo a-sister has-img fullpic" style="margin:0"><img src="img/e6-gold-tree.jpg" alt="A Christmas tree trimmed in gold, white and black ornaments above wrapped gifts" loading="lazy" style="object-position:50% 30%"></figure>
-      <div class="text"><p class="tag">Sisterhood</p><h4>Host a Sisters Ornament Swap</h4>
-        <ol><li>Invite a few sisters and set a price limit such as $10.</li><li>Ask each sister to bring one wrapped ornament.</li><li>Draw numbers to choose and trade.</li><li>Have each sister share why she chose her ornament.</li></ol>
-        <p>Every time you hang yours you will remember your sisters.</p></div>
-    </article>
-
-    <article class="feature wide stack">
-      <figure class="photo a-sister has-img fullpic" style="margin:0"><img src="img/e6-flag.jpg" alt="An American flag waving against a clear blue sky" loading="lazy"></figure>
-      <div class="text"><p class="tag">Remembrance</p><h4>Remembering Pearl Harbor</h4>
-        <p>Eighty five years ago the attack on Pearl Harbor took the lives of more than 2,400 Americans. Military nurses cared for the wounded through that terrible day.</p>
-        <p>Please pause on Monday December 7 to remember those who served and those who were lost.</p></div>
-    </article>
-
-    <article class="feature">
-      <figure class="photo a-sister has-img fullpic" style="margin:0"><img src="img/e6-wreaths.jpg" alt="Rows of white headstones each adorned with a green wreath and red bow" loading="lazy"></figure>
-      <div class="text"><p class="tag">Honor Them</p><h4>Wreaths Across America Day</h4>
-        <p>On Saturday December 19 volunteers across the country will place wreaths on the graves of Veterans and say each name aloud. It is a quiet and powerful way to spend a December morning with your sisters.</p>
-        <ul><li>Arlington National Cemetery begins at 8 a.m. Registration is not required. Tram and shuttle service is limited throughout December.</li><li>Delaware Veterans Memorial Cemetery in Millsboro holds its ceremony at 12 p.m. with wreath placement right after. Parking is limited so please carpool.</li></ul>
-        <p class="tw"><b>This week:</b> Choose a cemetery near you, invite a sister and dress warmly.</p></div>
-    </article>
-    <article class="feature">
-      <figure class="photo a-sister has-img fullpic" style="margin:0"><img src="img/e6-glass-dome-tree.jpg" alt="A towering Christmas tree with red and gold ornaments beneath a glass dome" loading="lazy"></figure>
-      <div class="text"><p class="tag">Safe and Merry</p><h4>Keep Your Tree and Candles Safe</h4>
-        <p>A dry Christmas tree can catch fire quickly. A few simple habits keep your home merry and safe.</p>
-        <ul><li>Water your tree every day.</li><li>Keep it at least three feet from fireplaces, space heaters, candles and heat vents.</li><li>Make sure the tree does not block a door.</li><li>Use lights with a testing lab label and throw away any with broken bulbs or worn wires.</li><li>Turn off tree lights before you go to bed or leave home.</li><li>Never decorate a tree with lit candles.</li><li>Take the tree down after the holidays or when it dries out.</li></ul></div>
-    </article>
-
-    <article class="feature">
-      <figure class="photo a-sister has-img fullpic" style="margin:0"><img src="img/e6-lit-trees.jpg" alt="A row of glowing Christmas trees reflected on the water at dusk" loading="lazy"></figure>
-      <div class="text"><p class="tag">Sisterhood</p><h4>A Christmas Lights Drive</h4>
-        <p>Pile into one car with your sisters, fill a thermos with hot cocoa and turn up the Christmas music. Drive through the neighborhoods and parks in your town that are known for their lights.</p>
-        <p>Vote for the best house and end the night with dessert together.</p></div>
-    </article>
-    <article class="feature">
-      <figure class="photo a-sister has-img fullpic" style="margin:0"><img src="img/e6-white-gifts.jpg" alt="Gifts wrapped in white paper with twine, pinecones and gold stars" loading="lazy"></figure>
-      <div class="text"><p class="tag">Giving</p><h4>Twelve Days of Christmas Kindness</h4>
-        <p>From Monday December 14 through Christmas Day try one simple act of kindness each day.</p>
-        <ol><li>Call a sister you have not spoken to in months.</li><li>Leave a thank you note for your mail carrier.</li><li>Pay for the coffee of the person behind you.</li><li>Bake an extra batch of cookies for a neighbor.</li><li>Donate a warm coat you no longer wear.</li><li>Send a Christmas card to a Veteran who lives alone.</li><li>Carry groceries or clear a walkway for someone who needs help.</li><li>Offer a sister a ride to an appointment or the store.</li><li>Text a word of encouragement to someone who is grieving.</li><li>Leave a generous tip for your server.</li><li>Share The Valor Weekly with a woman Veteran.</li><li>On Christmas Day tell the people you love exactly why you love them.</li></ol></div>
-    </article>
-
-    <article class="feature wide stack">
-      <figure class="photo a-sister has-img fullpic" style="margin:0"><img src="img/sisterhood-books.jpg" alt="Women reading together in a sunlit library" loading="lazy"></figure>
-      <div class="text"><p class="tag">Valor Book Club</p><h4>Vibe by Adam Grant</h4>
-        <p class="lede">A book about the secrets of strong connections in a lonely world</p>
-        <p>Our first Valor Book Club selection is <i>Vibe</i> by Adam Grant. Grant is an organizational psychologist at the Wharton School. The publisher reports that the book became an instant New York Times bestseller after its release on October 13, 2026.</p>
-        <p><i>Vibe</i> explores why so many of us feel lonely and how we can build stronger connections. It is a perfect read for women who served. The bonds we formed in uniform can be hard to replace.</p>
-        <h5 class="listhead">Four Kinds of Connection</h5>
-        <ul><li><b>Associates.</b> People we work with or trade favors with.</li><li><b>Allies.</b> People who share a purpose with us.</li><li><b>Pals.</b> People we share fun and interests with.</li><li><b>Companions.</b> People who truly care for us.</li></ul>
-        <p>Grant reminds us that one person can fill more than one role and that a relationship can grow over time. People also tend to feel better when they lean on several people rather than just one.</p>
-        <h5 class="listhead">Questions for Your Book Club</h5>
-        <ol><li>Which of the four kinds of connection do you have the most of today?</li><li>Who was a companion to you during your time in service?</li><li>What small ritual could you start with a sister this month?</li></ol>
-        <p class="tw"><b>This week:</b> Order or borrow a copy and invite two sisters to read along with you.</p></div>
-    </article>
-
-    <article class="feature wide stack">
-      <figure class="photo a-fashion has-img lookbook" style="margin:0"><img src="img/e6-gold-sequin.jpg" alt="A woman in a gold sequin dress before glowing lights" loading="lazy"><img src="img/e6-green-sequin.jpg" alt="A woman in a green sequin jumpsuit holding a vinyl record" loading="lazy"><img src="img/e6-mauve-sequin.jpg" alt="A smiling woman in a blush sequin gown" loading="lazy"></figure>
-      <div class="text"><p class="tag">Fashion</p><h4>The Party Edit</h4>
-        <p class="lede">Three ways to shine on New Year's Eve</p>
-        <p>The final night of the year deserves a little drama. This season's most beautiful party looks share one secret. Choose a single piece that shimmers and let everything else whisper.</p>
-        <h5 class="listhead">Look One &middot; Golden Hour</h5>
-        <p>A gold sequin column dress catches every light in the room. Wear your hair long and sleek with a soft smoky eye, a nude lip and long drop earrings. Let the gold do the talking.</p>
-        <h5 class="listhead">Look Two &middot; Emerald Jazz Age</h5>
-        <p>A green sequin jumpsuit dances from the first toast to the last song. Sweep your hair into an elegant updo and add a statement choker with a classic red lip. A jumpsuit looks just as stunning with heels or flats.</p>
-        <h5 class="listhead">Look Three &middot; Rose Gold Glamour</h5>
-        <p>A blush sequin gown with soft bell sleeves feels romantic and modern at once. Pair it with cascading waves, crystal hoop earrings and a warm bronzed glow.</p>
-        <h5 class="listhead">Style Secrets</h5>
-        <ul><li>Let one piece sparkle and keep the rest simple.</li><li>Choose tailoring that lets you move, sit and dance with ease.</li><li>Tuck a pair of flats in your bag for the ride home.</li><li>Borrow from a sister or rent a gown to save money.</li><li>Add an elegant wrap for the cold walk to the car.</li></ul>
-        <p>The most luxurious thing you can wear is confidence. Walk into 2027 like the woman of valor you are.</p></div>
-    </article>
-
-    <article class="feature">
-      <figure class="photo a-fashion has-img fullpic" style="margin:0"><img src="img/fashion-coat.jpg" alt="A smiling woman in a cream wool coat holding a warm drink" loading="lazy" style="object-position:50% 25%"></figure>
-      <div class="text"><p class="tag">Fashion</p><h4>The Trend Report</h4>
-        <p class="lede">Three pieces to wear now</p>
-        <p>This season the most elegant women are dressing in heritage with a touch of evening glamour. These three pieces will carry you from family dinner to the last party of the year.</p>
-        <h5 class="listhead">The Black Lace Dress</h5>
-        <p>A black lace dress is the party dress of the season. It feels romantic yet refined. Pair it with sheer tights, a sleek heel and a single statement earring.</p>
-        <h5 class="listhead">The Pleated Plaid Midi Skirt</h5>
-        <p>Choose navy, beige or brown plaid with soft pleats that move as you walk. Wear it with a cashmere sweater and boots for a family gathering. For an evening out pair it with a lace top.</p>
-        <h5 class="listhead">The Dropped Waist</h5>
-        <p>The dropped waist has returned to the runways this season. A seam that sits low at the hip creates a long and graceful line. Look for it in dresses and tunic tops.</p>
-        <p>Style note. Instead of a sequin dress you may wear only once choose a sequin top or skirt you can style again and again.</p></div>
-    </article>
-    <article class="feature">
-      <figure class="photo a-beauty has-img fullpic" style="margin:0"><img src="img/beauty-cream.jpg" alt="A woman applying a rich cream to her neck" loading="lazy" style="object-position:50% 30%"></figure>
-      <div class="text"><p class="tag">Valor Favorite Picks</p><h4>Our December Favorites</h4>
-        <p class="lede">Three things we love this month</p>
-        <h5 class="listhead">The Fragrance</h5>
-        <p>Lanc&ocirc;me La Vie Est Belle Very Cherry is a new holiday scent with notes of black cherry, violet leaf and warm oud. It is rich, festive and made for candlelit evenings.</p>
-        <h5 class="listhead">The Outfit</h5>
-        <p>A black lace dress with sheer tights, a velvet wrap and gold drop earrings. It is timeless, polished and ready for every invitation on your calendar.</p>
-        <h5 class="listhead">The Beauty Pick</h5>
-        <p>A long wearing lipstick in berry or classic red. Choose a creamy formula with a soft shine that stays beautiful from the first toast to the last dance.</p></div>
-    </article>
-
-    <article class="feature">
-      <figure class="photo a-beauty has-img" style="margin:0"><img src="img/rackelle.jpg" alt="Rackelle in sunglasses and a leather jacket overlooking the water" loading="lazy" style="object-position:50% 25%"></figure>
-      <div class="text"><p class="tag">Beauty by Rackelle</p><h4>Christmas Day Radiance</h4>
-        <p>The most beautiful holiday look is the one that says you rested well and feel at peace. Think luminous skin, a flush of berry and hair with a soft glossy finish.</p>
-        <ul><li>Treat your skin to a hydrating mask the night before.</li><li>Press a cream blush in berry or rose onto the apples of your cheeks for a natural winter flush.</li><li>Choose a berry or wine lip and blot once for a velvet finish.</li><li>Sweep a touch of gold shimmer across the center of each lid.</li><li>Smooth a drop of hair oil through the ends for shine.</li></ul></div>
-    </article>
-    <article class="feature">
-      <figure class="photo a-fashion has-img fullpic" style="margin:0"><img src="img/e6-winter-white.jpg" alt="A woman in a cream coat and plush scarf on a city street lit for the holidays" loading="lazy" style="object-position:50% 30%"></figure>
-      <div class="text"><p class="tag">Fashion</p><h4>Winter White</h4>
-        <p>Nothing feels more luxurious in December than winter white. A cream coat, an ivory sweater or a soft camel scarf brings instant polish to jeans and boots.</p>
-        <p>Pair cream with camel, gold or deep burgundy for a look that feels rich without costing a fortune. The best wool coats often wait in secondhand and consignment shops. Shop with a sister and make a day of it.</p></div>
-    </article>
-
-    <article class="feature">
-      <figure class="photo a-sister has-img fullpic" style="margin:0"><img src="img/e6-candle.jpg" alt="A woman holding a lit candle in a darkened room" loading="lazy" style="object-position:50% 30%"></figure>
-      <div class="text"><p class="tag">Faith</p><h4>The Light of Christmas Eve</h4>
-        <p>Christmas Eve holds a hush unlike any other night of the year. In sanctuaries across our region candles are lit one by one until the whole room glows with a single shared light. It is a beautiful picture of sisterhood. No one carries the light alone.</p>
-        <p>If you have drifted from church or simply have no one to sit beside this year please invite a sister to a Christmas Eve candlelight service. Sit together. Sing the old carols. Let the quiet do its work on your heart.</p>
-        <p class="tw"><b>This week:</b> Look up the Christmas Eve service times at a church near you and invite a sister to join you.</p></div>
-    </article>
-    <article class="feature">
-      <figure class="photo a-sister has-img fullpic" style="margin:0"><img src="img/e6-window-mug.jpg" alt="A woman holding a warm mug by a rainy cafe window" loading="lazy" style="object-position:50% 40%"></figure>
-      <div class="text"><p class="tag">You Are Not Alone</p><h4>When Christmas Hurts</h4>
-        <p>Not every sister feels merry in December. Grief, distance and old memories can make this season heavy. If that is you please know you are not alone.</p>
-        <p>Vet Centers offer free and confidential counseling for eligible Veterans and service members including members of the National Guard and Reserve. Call the Vet Center Call Center any hour of the day or night at <a class="tap" href="tel:+18779278387">1-877-927-8387</a>.</p>
-        <p class="tw"><b>This week:</b> Plan one small comfort for yourself on Christmas Day such as a walk, a call with a sister or a favorite movie.</p></div>
-    </article>
-
-    <article class="feature wide">
-      <figure class="photo a-food has-img bake-pair" style="margin:0"><img src="img/e6-family-tree.jpg" alt="A mother and her two daughters in plaid dresses at a Christmas table" loading="lazy" style="object-position:50% 30%"><img src="img/e6-breakfast.jpg" alt="Fried eggs on toast with asparagus on a festive breakfast table" loading="lazy"></figure>
-      <div class="text"><p class="tag">Healthy Food</p><h4>Christmas Morning Spinach and Mushroom Egg Bake</h4>
-        <p class="lede">A warm and colorful breakfast you can put together on Christmas Eve. It serves eight.</p>
-        <div class="recipe">
-          <div><h5>You Will Need</h5><ul><li>10 large eggs</li><li>1 cup milk</li><li>2 cups fresh spinach, chopped</li><li>1 cup sliced mushrooms</li><li>1/2 cup diced red bell pepper</li><li>1/2 cup shredded sharp cheddar</li><li>1/4 cup crumbled feta</li><li>1 teaspoon olive oil</li><li>1/2 teaspoon garlic powder</li><li>1/2 teaspoon salt</li><li>1/4 teaspoon black pepper</li></ul></div>
-          <div><h5>Method</h5><ol><li>Heat the oven to 350 degrees and grease a 9 by 13 inch baking dish.</li><li>Warm the oil in a skillet. Cook the mushrooms and pepper for 5 minutes. Add the spinach and stir until it wilts.</li><li>Spread the vegetables in the baking dish.</li><li>Whisk the eggs, milk, garlic powder, salt and pepper. Pour the mixture over the vegetables and top with both cheeses.</li><li>Bake for 35 to 40 minutes until the center is set. Let it rest 5 minutes before cutting.</li><li>To make it ahead cover and refrigerate it on Christmas Eve. Add about 10 minutes to the baking time.</li></ol></div>
-        </div></div>
-    </article>
-
-    <article class="feature wide">
-      <figure class="photo a-food has-img fullpic" style="margin:0"><img src="img/e6-veg-platter.jpg" alt="A platter of roasted vegetables on a richly patterned table" loading="lazy"></figure>
-      <div class="text"><p class="tag">Healthy Food</p><h4>Maple Rosemary Roasted Root Vegetables</h4>
-        <p class="lede">A jewel toned side dish for your Christmas table. It serves eight.</p>
-        <div class="recipe">
-          <div><h5>You Will Need</h5><ul><li>3 large carrots, peeled and cut into 2 inch pieces</li><li>3 parsnips, peeled and cut into 2 inch pieces</li><li>1 medium sweet potato, cubed</li><li>1 red onion, cut into wedges</li><li>2 cups Brussels sprouts, halved</li><li>3 tablespoons olive oil</li><li>2 tablespoons pure maple syrup</li><li>1 tablespoon fresh rosemary, chopped</li><li>1 teaspoon salt</li><li>1/2 teaspoon black pepper</li><li>1/3 cup pomegranate seeds</li></ul></div>
-          <div><h5>Method</h5><ol><li>Heat the oven to 425 degrees and line two baking sheets with parchment.</li><li>Toss the vegetables with the oil, rosemary, salt and pepper.</li><li>Spread them in a single layer on both sheets so they roast instead of steam.</li><li>Roast for 25 minutes. Drizzle with the maple syrup and toss.</li><li>Roast 10 to 15 minutes more until tender and golden at the edges.</li><li>Scatter the pomegranate seeds over the top just before serving.</li></ol></div>
-        </div></div>
-    </article>
-
-    <article class="feature">
-      <figure class="photo a-food has-img fullpic" style="margin:0"><img src="img/e6-sparkler.jpg" alt="Glasses of a ruby red sparkling drink on a gold tray" loading="lazy"></figure>
-      <div class="text"><p class="tag">Healthy Food</p><h4>Cranberry Pomegranate Sparkler</h4>
-        <p class="lede">A festive drink with no alcohol made for toasting with your sisters. It serves eight.</p>
-        <h5 class="listhead">You Will Need</h5>
-        <ul><li>2 cups unsweetened cranberry juice</li><li>2 cups pomegranate juice</li><li>1/4 cup fresh lime juice</li><li>2 tablespoons honey</li><li>1 liter sparkling water, chilled</li><li>Fresh cranberries, rosemary sprigs and lime slices for garnish</li></ul>
-        <h5 class="listhead">Method</h5>
-        <ol><li>Stir the juices and honey in a large pitcher until the honey dissolves.</li><li>Chill for at least one hour.</li><li>Add the sparkling water just before serving.</li><li>Pour over ice and garnish each glass with cranberries, a sprig of rosemary and a slice of lime.</li></ol></div>
-    </article>
-    <article class="feature">
-      <figure class="photo a-food has-img bake-pair" style="margin:0"><img src="img/e6-red-bow-table.jpg" alt="A holiday place setting with a red satin bow and gold flatware" loading="lazy"><img src="img/e6-table.jpg" alt="A long candlelit table dressed with white flowers and greenery" loading="lazy"></figure>
-      <div class="text"><p class="tag">Gatherings</p><h4>Set an Elegant Christmas Table</h4>
-        <p>A beautiful table tells your guests they are cherished. Whether you host a Christmas brunch or a candlelit dinner these touches turn any room into an occasion.</p>
-        <ul><li>Begin with a white or cream tablecloth.</li><li>Run a garland of fresh greenery down the center.</li><li>Add white candles of different heights and never leave them burning unattended.</li><li>Bring warmth with gold chargers or napkin rings.</li><li>Write each guest's name on a small card along with one quality you admire in her.</li><li>Keep the centerpiece low so everyone can see one another.</li></ul></div>
-    </article>
-
-    <article class="feature">
-      <figure class="photo a-sister has-img fullpic" style="margin:0"><img src="img/e6-kraft-gift.jpg" alt="A gift wrapped in kraft paper with a red ribbon and a gingerbread cookie" loading="lazy"></figure>
-      <div class="text"><p class="tag">Gifts</p><h4>Gifts From the Heart Under $20</h4>
-        <p>The most treasured gifts are often the simplest.</p>
-        <ul><li>A jar of homemade cocoa mix tied with ribbon</li><li>A framed photo of the two of you</li><li>A handwritten recipe card of your favorite dish</li><li>A small journal with a note on the first page</li><li>A coupon for a coffee date or a walk together</li></ul></div>
-    </article>
-    <article class="feature">
-      <figure class="photo a-sister has-img fullpic" style="margin:0"><img src="img/e6-puppy.jpg" alt="A smiling woman holding her new curly brown puppy" loading="lazy" style="object-position:50% 30%"></figure>
-      <div class="text"><p class="tag">Gifts</p><h4>The Valor Gift Guide</h4>
-        <p>Thoughtful gifts for the women you love at every price.</p>
-        <h5 class="listhead">Under $25</h5>
-        <ul><li>A cozy pair of knit socks and a scented candle</li><li>A pretty journal with a heartfelt note inside</li><li>A loose leaf tea sampler with a favorite mug</li></ul>
-        <h5 class="listhead">Under $50</h5>
-        <ul><li>A soft cashmere blend scarf in winter white or burgundy</li><li>A spa set with bath soak and lotion</li><li>A framed photo of a favorite memory</li></ul>
-        <h5 class="listhead">A Little Splurge</h5>
-        <ul><li>A day at a spa with a sister</li><li>Tickets to a holiday concert or play</li><li>A piece of fine jewelry such as gold hoops or a pendant</li><li>A new furry friend adopted from a local shelter, chosen together and only when she is ready</li></ul>
-        <p>Look for small businesses owned by women Veterans. Every purchase helps a sister build her dream.</p></div>
-    </article>
-
-    <article class="feature">
-      <figure class="photo a-fashion has-img fullpic" style="margin:0"><img src="img/e6-three-shopping.jpg" alt="Three women shopping together on a snowy evening with gifts and coffee" loading="lazy" style="object-position:50% 30%"></figure>
-      <div class="text"><p class="tag">Shopping</p><h4>Smart Christmas Shopping</h4>
-        <p>The savviest shoppers plan before they spend. These habits stretch every holiday dollar.</p>
-        <ul><li>Always ask about a military discount. Many stores and restaurants honor one.</li><li>Write down every name and a spending limit before you shop.</li><li>Compare prices at two or three stores and sign up for store emails for extra coupons.</li><li>Save the sales after Christmas for wrapping paper, cards and decorations for next year.</li><li>Buy only from websites you know. Never pay with a gift card or wire transfer when a seller asks.</li></ul></div>
-    </article>
-    <article class="feature">
-      <figure class="photo a-beauty has-img fullpic" style="margin:0"><img src="img/beauty-soak.jpg" alt="A candlelit spa setting with a rose petal foot soak" loading="lazy"></figure>
-      <div class="text"><p class="tag">Give Back</p><h4>Fill a Spa Basket for a Sister</h4>
-        <p>The VA Wilmington Health Care System lists spa baskets for female Veterans among the gifts it welcomes. Gather your sisters and fill a basket with new lotions, bath products, a soft blanket and a gift card. Then deliver it together.</p>
-        <p>Items must be new and homemade food is not accepted. Please call Voluntary Service at <a class="tap" href="tel:+13029942511">302-994-2511</a> extension 34545 before you drop off your gift.</p></div>
-    </article>
-
-    <article class="feature">
-      <figure class="photo a-sister has-img fullpic" style="margin:0"><img src="img/e6-visionboard.jpg" alt="A woman arranging pictures on a large white poster board" loading="lazy"></figure>
-      <div class="text"><p class="tag">New Year</p><h4>A Sisters Vision Board Night</h4>
-        <p>Before the ball drops on Thursday December 31 gather your sisters for a vision board night. Bring magazines, scissors, glue and poster board. Cut out the words and pictures that speak to the year you want.</p>
-        <p>Share your boards and promise to cheer each other on all year long.</p></div>
-    </article>
-    <article class="feature">
-      <figure class="photo a-sister has-img fullpic" style="margin:0"><img src="img/e6-ny-sign.jpg" alt="A New Year sign held before a Christmas tree trimmed in gold" loading="lazy"></figure>
-      <div class="text"><p class="tag">Resource Connection Hub</p><h4>Your New Year Health Checklist</h4>
-        <p>Start 2027 connected to the care you earned.</p>
-        <ul><li><b>Enroll in VA health care.</b> Apply online, by phone, by mail or in person. Call <a class="tap" href="tel:+18772228387">877-222-8387</a> Monday through Friday from 8 a.m. to 8 p.m. Eastern. Most decisions arrive in less than a week.</li><li><b>Call or text the Women Veterans Call Center.</b> It is free and confidential at <a class="tap" href="tel:+18558296636">1-855-829-6636</a>. Hours are Monday through Friday from 8 a.m. to 10 p.m. and Saturday from 8 a.m. to 6:30 p.m. Eastern except federal holidays. Staff can help you enroll, make an appointment, refill a prescription or reach the Women Veterans Program Manager near you.</li><li><b>Talk to someone any hour.</b> The Vet Center Call Center is open around the clock at <a class="tap" href="tel:+18779278387">1-877-927-8387</a>.</li></ul></div>
-    </article>
-
-    <article class="feature wide stack">
-      <figure class="photo a-sister has-img lookbook" style="margin:0"><img src="img/e6-balloons.jpg" alt="A joyful woman in a sequin top with gold star balloons and confetti" loading="lazy"><img src="img/e6-ny-props.jpg" alt="Two laughing women with Happy New Year party props before gold tinsel" loading="lazy"><img src="img/e6-ny-tinsel.jpg" alt="Two smiling women in sequins before a gold tinsel curtain" loading="lazy"><img src="img/e6-ny-toast.jpg" alt="Three women raising a toast beside a small Christmas tree" loading="lazy"><img src="img/e6-ny-garland.jpg" alt="A gold Happy New Year garland with gold and silver balloons" loading="lazy"><img src="img/e6-ny-tree-sequin.jpg" alt="A woman in a gold sequin dress trimming a Christmas tree" loading="lazy"></figure>
-      <div class="text"><p class="tag">Ring In 2027</p><h4>New Year's Plans and Ideas</h4>
-        <p>How you welcome the new year sets the tone for the months ahead. Here are lovely ways to celebrate with your sisters.</p>
-        <ul><li><b>Host a New Year's Eve watch party.</b> Serve the Cranberry Pomegranate Sparkler, play your favorite music and count down together.</li><li><b>Write a letter to your future self.</b> Seal it and open it next December.</li><li><b>Share three wins and three hopes.</b> Let each sister name what she is proud of this year and what she hopes for next year.</li><li><b>Start the year outdoors.</b> Delaware State Parks has hosted free First Day Hikes on New Year's Day in past years. Check your state parks website for this year's list and invite a sister.</li><li><b>Choose one word for 2027.</b> Peace, courage, joy or rest. Write it where you will see it every morning.</li></ul></div>
-    </article>
-  </div>
-
-  <div class="givebox">
-    <img src="img/e6-navy-gift.jpg" alt="A navy gift box tied with a gold satin ribbon" loading="lazy">
-    <div>
-      <p class="eyebrow">Year End Giving</p>
-      <h3>The Because She Served Building Fund</h3>
-      <p>As the year comes to a close please consider a gift to the Because She Served Building Fund. Your generosity helps us work toward land and a future shelter for women Veterans. Please visit our website to give.</p>
-      <p><a class="givebtn" href="https://www.militarywomenofvalor.org" target="_blank" rel="noopener">Give Today</a></p>
-    </div>
-  </div>
+<div class="copy">
+<p class="eyebrow">The Holiday Issue</p>
+<h2 class="pinkhead">Time to Shine<br/>The Holiday Season Is Here</h2>
+<p class="dek">A December celebration of faith, sisterhood, style and the year ahead</p>
+<ul aria-label="In this issue" class="contents">
+<li>A Letter From Our Founder</li>
+<li>Valor Sisters Corner</li>
+<li>Sister Check</li>
+<li>Resource Connection Hub</li>
+<li>Self Care, Wellness and Beauty</li>
+<li>The Party Edit</li>
+<li>The Valor Playlist</li>
+<li>Holiday Recipes</li>
+<li>The Valor Gift Guide</li>
+<li>Ring In 2027</li>
+<li>Events Near You</li>
+</ul>
 </div>
-
-<section class="duo inner">
-  <div>
-    <p class="eyebrow">Events Near You</p>
-    <h3>December 2026</h3>
-    <figure class="sisbanner evbanner"><img src="img/e6-two-women-bags.jpg" alt="Two smiling women in winter hats carrying shopping bags" loading="lazy"></figure>
-    <ul class="cal st">
-      <li><time><b>TBA</b></time><div><h4>Events Coming From Lena</h4><p class="note">Lena will send the December events for this section.</p></div></li>
-    </ul>
-    <p class="calnote">Event details are provided by each host and are subject to change. Please confirm before attending.</p>
-  </div>
+<figure class="photo a-cover has-img cover-square" style="margin:0">
+<img alt="A woman in an elegant navy satin gown standing in profile" src="img/e6-cover-blue-gown.jpg" style="object-position:50% 12%"/>
+<figcaption>Time to Shine</figcaption>
+</figure>
 </section>
-
+<article class="letter inner" id="founder">
+<p class="eyebrow">From Our Founder</p>
+<h3>Welcome to the Season of Sisterhood</h3>
+<p>Dearest Valor Family,</p>
+<p class="first">Have we got news for you!</p>
+<figure class="founder"><img alt="A glowing Christmas tree surrounded by wrapped gifts in a warm living room" src="img/e6-living-room-tree.jpg" style="aspect-ratio:auto;object-fit:contain"/></figure>
+<p>It is Christmas time and we are delighted to bring you a full monthly edition from your Valor Magazine team. This is the season to bring out all things new and leave the old behind. Please allow us to introduce The Valor Magazine, First Edition.</p>
+<p>December is here and the season of lights has begun. This is a month for gathering, giving and celebrating the women who stand beside us. It can also be a lonely season for some of our sisters. Please keep reaching out to one another.</p>
+<p>Inside you will find the season’s trends, our first Valor Book Club selection, our favorite picks, ways to shine at holiday gatherings, recipes to share and ideas to welcome the new year with intention.</p>
+<p>This space was created for you. If there is a story you would love to read or a topic you would like us to explore please send your suggestion to <span class="mail">contact@militarywomenofvalor.org</span>. Every suggestion will be thoughtfully considered. If we feature your idea you will hear from us within 7 to 14 days.</p>
+<p>Merry Christmas and Happy New Year.</p>
+<p>With gratitude,</p>
+<p>Lena Goodman<br/>Founder · Military Women of Valor</p>
+</article>
+<section class="sisters" id="sisters">
+<div class="inner">
+<div class="stormcheck">
+<p class="eyebrow">Salute</p>
+<h3>Two Birthdays to Celebrate</h3>
+<p>The National Guard turns 390 on Sunday December 13. It traces its roots to December 13, 1636, when the Massachusetts colonial militia formed three regiments.</p>
+<p>The Space Force, our nation's newest branch, marks seven years on Sunday December 20. It was established on December 20, 2019.</p>
+<p>Both anniversaries are a wonderful reason to honor the women who wear these uniforms today and the women who wore them before. Many of our Valor Sisters served in the Guard while raising children, building careers and answering the call in their own communities. Others helped launch a brand new branch and wrote its first chapter.</p>
+<p>Take a moment this month to ask a sister about her service. Ask where she was stationed, what she was proudest of and who stood beside her. You may be surprised by the stories you hear. Every woman who served carries a piece of our history.</p><p class="tw"><b>This week:</b> Send a birthday note to a sister who served in the Guard or the Space Force and thank her for her service.</p>
+</div>
+<div class="section-head">
+<p class="eyebrow">Valor Sisters Corner</p>
+<h3>Valor Sisters <em>Corner</em></h3>
+<p>Sisters helping sisters every step of the way</p>
+</div>
+<figure class="sisbanner"><img alt="Three smiling women in knit hats and scarves in the snow" loading="lazy" src="img/e6-winter-hats.jpg"/></figure>
+<ol class="sislist">
+<li><h4>Make Room at the Table</h4><p>The holidays can feel crowded for some and empty for others. An open seat at your table can mean everything to a woman who would otherwise spend the day alone.</p><p class="tw"><b>This week:</b> Ask one sister about her holiday plans and invite her if she has none.</p></li>
+<li><h4>Give the Gift of Time</h4><p>The best present is often an afternoon together. A shared coffee, a phone call or help wrapping gifts says more than anything in a box.</p><p class="tw"><b>This week:</b> Offer one sister an hour of your time.</p></li>
+<li><h4>Honor the Empty Chair</h4><p>Many sisters miss someone during the holidays. A parent, a spouse or a battle buddy may be gone. Saying their name and sharing a memory can bring comfort.</p><p class="tw"><b>This week:</b> Ask a sister about someone she misses and listen to her story.</p></li>
+<li><h4>Celebrate Each Other</h4><p>A new job, a degree, a recovery or simply getting through a hard season deserves to be celebrated.</p><p class="tw"><b>This week:</b> Send a sister a note celebrating something she did this year.</p></li>
+</ol>
+<p class="risebar">When one sister rises we all rise</p>
+<div class="features sisfeatures">
+<article class="feature wide stack">
+<figure class="photo a-sister has-img fullpic" style="margin:0"><img alt="Two women talking on a couch with mugs in hand" loading="lazy" src="img/e5-sistercheck.jpg"/></figure>
+<div class="text"><p class="tag">Sister Check</p><h4>We Got Your Six</h4>
+<p>The holidays are full of music and lights but they can also bring stress, grief and loneliness. Many women who served feel the weight of this season more than they show.</p>
+<p>This week check on a sister who may be carrying a heavy heart. Send a text that says <i>I was thinking of you. Can we get together this week?</i> Then follow through.</p>
+<p>A simple message can open a door that has been closed for months. You do not need the perfect words. You only need to show up and keep showing up. Offer to bring coffee, take a walk or sit together while the kettle boils.</p>
+<p>If your sister shares that she is struggling please listen without rushing to fix it. Let her know she matters and that help is close at hand.</p><div class="crisisbox"><p class="cb-label">If you or a sister needs to talk right now</p><p class="cb-title">Veterans Crisis Line</p><p><a class="tap" href="tel:988">Dial 988 then press 1</a>. <a class="tap" href="sms:838255">Text 838255</a>. Available 24 hours a day. You do not need to be enrolled in VA care.</p></div></div>
+</article>
+</div>
+<div class="hubnews">
+<p class="eyebrow">Resource Connection Hub</p>
+<h3>VA and Military News This Month</h3>
+<ul>
+<li><b>Painting with sisters.</b> Women Veterans gathered at the Raleigh Vet Center in North Carolina for an evening of painting and conversation. It is a lovely idea to bring home to your own circle of sisters.</li>
+<li><b>Help adapting your home.</b> VA Specially Adapted Housing grants help eligible Veterans with certain service connected disabilities buy, build or modify a home for accessibility. The grant can be used up to six times.</li>
+<li><b>Community care at record levels.</b> VA paid a record $44.8 billion for Veterans' care with community providers in fiscal year 2026. Pennsylvania was among the top ten states at $1.5 billion.</li>
+<li><b>A reminder for women Veterans.</b> Enrolled women Veterans can book VA gynecology appointments directly. No referral from primary care is needed.</li>
+<li><b>Shop the exchanges online.</b> Honorably discharged Veterans can shop the military exchange websites. Verify your eligibility once and shop all four exchanges. Uniforms, alcohol and tobacco are not included.</li>
+</ul>
+</div>
+</div>
+</section>
+<div class="inner">
+<div class="features">
+<article class="feature">
+<figure class="photo a-beauty has-img fullpic" style="margin:0"><img alt="A woman in a cream sweater holding a mug beside a Christmas tree" loading="lazy" src="img/e6-cream-sweater.jpg" style="object-position:50% 30%"/></figure>
+<div class="text"><p class="tag">Self Care</p><h4>Protect Your Peace This Season</h4>
+<p>The holidays bring invitations, shopping lists and long to do lists. Protecting your peace is not selfish. It keeps you strong for the people you love.</p>
+<ul><li>Say no to one thing that drains you.</li><li>Set a holiday budget and keep to it.</li><li>Schedule one quiet evening each week just for you.</li><li>Step outside for ten minutes of fresh air each day.</li><li>Keep a short gratitude list by your bed.</li></ul>
+<p>You cannot pour from an empty cup.</p><p>Peace is not the absence of a busy calendar. It is the calm you carry into it. When you guard a little space for yourself each day you arrive at every gathering rested and present instead of worn and rushed.</p>
+<p>Start with your mornings. Before you reach for your phone sit with a warm cup and three slow breaths. Name one thing you are grateful for and one thing you will let go of today. Small rituals like these build a steady foundation for the weeks ahead.</p>
+<p>It is also wise to plan your holiday spending before the first invitation arrives. Decide what you will give and to whom. Then protect that plan with kindness and confidence. A thoughtful handwritten note can mean more than any gift in a box.</p></div>
+</article>
+<article class="feature">
+<figure class="photo a-walk has-img fullpic" style="margin:0"><img alt="Two women in winter hats talking beneath a glowing arch of holiday lights" loading="lazy" src="img/e6-light-arch.jpg"/></figure>
+<div class="text"><p class="tag">Wellness</p><h4>Stay Well Through the Holidays</h4>
+<p>Cold weather, rich food and busy schedules can wear you down. A few steady habits will keep you feeling your best.</p>
+<ul><li>Wash your hands often during cold and flu season.</li><li>Keep moving with a short daily walk.</li><li>Drink water between holiday treats.</li><li>Protect your sleep with a regular bedtime.</li><li>Talk with your doctor about seasonal vaccines.</li></ul>
+<p>Small steps add up to a healthier new year.</p><p>Wellness in winter begins with rhythm. Try to wake and sleep at the same times each day even when the parties run late. Keep a water bottle within reach and fill your plate with color before you reach for dessert.</p>
+<p>Movement matters most when the days are short. Bundle up for a brisk walk at midday when the sun is brightest. Invite a sister to join you. The fresh air and conversation will lift your spirits and keep you accountable.</p>
+<p>Finally make your health appointments before the new year begins. Check that your prescriptions are filled before the holidays and that you know how to reach your care team if you need them.</p></div>
+</article>
+<article class="feature wide">
+<figure class="photo a-food has-img fullpic" style="margin:0"><img alt="Cranberry oatmeal cookies with pecans on a white plate" loading="lazy" src="img/e6-cookies.jpg"/></figure>
+<div class="text"><p class="tag">Healthy Food</p><h4>Cranberry Orange Oatmeal Cookies</h4>
+<p class="lede">A lighter cookie for your sisters cookie swap. It makes about 24 cookies.</p>
+<div class="recipe">
+<div><h5>You Will Need</h5><ul><li>1 1/2 cups old fashioned oats</li><li>1 cup whole wheat flour</li><li>1 teaspoon baking soda</li><li>1 teaspoon cinnamon</li><li>1/4 teaspoon salt</li><li>1/2 cup unsalted butter, softened</li><li>1/2 cup brown sugar</li><li>1 large egg</li><li>1 teaspoon vanilla extract</li><li>Zest of 1 orange</li><li>3/4 cup dried cranberries</li><li>1/2 cup chopped pecans, optional</li></ul></div>
+<div><h5>Method</h5><ol><li>Heat the oven to 350 degrees and line two baking sheets with parchment.</li><li>Whisk the oats, flour, baking soda, cinnamon and salt in a bowl.</li><li>Beat the butter and brown sugar until creamy. Beat in the egg, vanilla and orange zest.</li><li>Stir in the dry mix. Then stir in the cranberries and pecans.</li><li>Drop tablespoons of dough 2 inches apart.</li><li>Bake for 10 to 12 minutes until golden at the edges. Cool for 5 minutes on the sheet.</li></ol></div>
+</div></div>
+</article>
+<article class="feature">
+<figure class="photo a-beauty has-img" style="margin:0"><img alt="Rackelle, Veteran aesthetician, smiling in a pink blazer" loading="lazy" src="img/rackelle-beauty.jpg" style="object-position:50% 25%"/></figure>
+<div class="text"><p class="tag">Beauty</p><h4>Beauty by Rackelle</h4>
+<p class="byline">Veteran Aesthetician</p>
+<p class="lede">Holiday Party Glow. A few simple steps will keep your look radiant from the first toast to the last dance.</p>
+<ul><li>Prep your skin with a gentle scrub and a rich moisturizer.</li><li>Add a touch of highlighter on your cheekbones.</li><li>Choose one statement. A bold red lip or a shimmering eye.</li><li>Finish with setting spray so your look lasts all night.</li><li>Keep blotting papers and lipstick in your purse.</li></ul><p>Rackelle reminds us that the most radiant skin begins with care long before the party. In the week before a big event drink plenty of water, sleep well and treat your skin to a gentle mask. On the evening itself apply your moisturizer first and give it a few minutes to settle before you begin your makeup.</p>
+<p>Let one feature lead. If you choose a bold red lip keep your eyes soft with a sweep of mascara. If you prefer a shimmering eye pair it with a sheer rose or nude lip. Balance is the secret to looking polished from the first toast to the last dance.</p></div>
+</article>
+<article class="feature">
+<figure class="photo a-fashion has-img fullpic" style="margin:0"><img alt="A woman in a cream coat standing before a giant glowing ornament of lights" loading="lazy" src="img/e6-light-ornament.jpg" style="object-position:50% 60%"/></figure>
+<div class="text"><p class="tag">Fashion</p><h4>Festive Looks for Every Budget</h4>
+<p>Holiday style does not have to cost a fortune. A few smart pieces can carry you from the office party to church to a night out with your sisters.</p>
+<ul><li>A little black dress or a velvet top</li><li>One sparkly piece such as a sequin skirt, jacket or clutch</li><li>Jewel tones like emerald, ruby and sapphire</li><li>Statement earrings to dress up any outfit</li></ul>
+<p>Shop your closet first and swap pieces with a sister.</p><p>Begin with what you already own. A simple black dress becomes brand new with a velvet wrap, a jeweled belt or a pair of statement earrings. A silk blouse paired with tailored trousers looks just as elegant at a holiday dinner as it does at church.</p>
+<p>When you do shop choose one piece you will wear again and again. A sequin top can sparkle on New Year’s Eve and then join a pair of jeans for a winter brunch. Invest in good tailoring. A garment that fits beautifully will always look more expensive than it is.</p>
+<p>Plan a closet swap with your sisters. Each sister brings two or three pieces she no longer wears. Everyone leaves with something new to her and no one spends a dime.</p></div>
+</article>
+<article class="feature wide">
+<figure class="photo a-music has-img ph-ada" style="margin:0"><img alt="Ada Tate with her guitar" loading="lazy" src="img/ada.jpg" style="object-position:50% 30%"/></figure>
+<div class="text"><p class="tag">Music</p><h4>The Valor Playlist with Ada Tate</h4>
+<p class="byline">Ada Tate · Navy Veteran · Singer, Songwriter and Producer</p>
+<p class="lede">Our music pages celebrate Ada Tate, a classically trained vocalist, United States Navy Veteran and founder of ALYT Production.</p>
+<p>This month Ada shares five classics to fill your home with the sound of Christmas.</p>
+<ol class="playlist">
+<li><span><i>This Christmas</i><small>Donny Hathaway</small></span></li>
+<li><span><i>Silent Night</i><small>The Temptations</small></span></li>
+<li><span><i>Winter Wonderland</i><small>Ella Fitzgerald</small></span></li>
+<li><span><i>Santa Baby</i><small>Eartha Kitt</small></span></li>
+<li><span><i>Joy to the World</i><small>Whitney Houston</small></span></li>
+</ol><p>Music has a beautiful way of carrying us home. Put this playlist on while you wrap gifts, bake cookies or gather around the table with the people you love. Sing along loudly and dance in the kitchen.</p></div>
+</article>
+<article class="feature">
+<figure class="photo a-travel has-img fullpic" style="margin:0"><img alt="A smiling woman in a knit hat at a holiday market stall filled with ornaments" loading="lazy" src="img/e6-market-stall.jpg"/></figure>
+<div class="text"><p class="tag">Travel</p><h4>A Holiday Market Day</h4>
+<p>Holiday markets across our region are filled with handmade gifts, warm drinks and twinkling lights. A market day with your sisters is a festive way to shop small and make memories.</p>
+<p>Wear comfortable shoes and set a budget before you go.</p><p>Plan your day the way you would plan a mission. Check the market hours before you leave and arrive early to enjoy the stalls before the crowds. Bring a reusable tote, a little cash for small vendors and a warm pair of gloves.</p>
+<p>Take your time as you browse. Many markets feature hand poured candles, knitted scarves, wooden ornaments and local honey that make thoughtful gifts. Stop for hot cider or cocoa and listen to the carolers. Look for vendors who are Veterans or women owned and let them know you appreciate their work.</p>
+<p>When your shopping is done find a cozy cafe and share a treat with your sisters. Talk about the gifts you found and the people you found them for. The memories you make together will last long after the wrapping paper is gone.</p></div>
+</article>
+<article class="feature">
+<figure class="photo a-sister has-img fullpic" style="margin:0"><img alt="A Christmas tree trimmed in gold, white and black ornaments above wrapped gifts" loading="lazy" src="img/e6-gold-tree.jpg" style="object-position:50% 30%"/></figure>
+<div class="text"><p class="tag">Sisterhood</p><h4>Host a Sisters Ornament Swap</h4><p>An ornament swap is one of the simplest and most joyful ways to gather your sisters this season. It costs little, takes less than an evening and leaves every guest with a keepsake she will treasure for years.</p>
+<ol><li>Invite a few sisters and set a price limit such as $10.</li><li>Ask each sister to bring one wrapped ornament.</li><li>Draw numbers to choose and trade.</li><li>Have each sister share why she chose her ornament.</li></ol>
+<p>Every time you hang yours you will remember your sisters.</p></div>
+</article>
+<article class="feature wide stack">
+<figure class="photo a-sister has-img fullpic" style="margin:0"><img alt="An American flag waving against a clear blue sky" loading="lazy" src="img/e6-flag.jpg"/></figure>
+<div class="text"><p class="tag">Remembrance</p><h4>Remembering Pearl Harbor</h4>
+<p>Eighty five years ago the attack on Pearl Harbor took the lives of more than 2,400 Americans. Military nurses cared for the wounded through that terrible day.</p>
+<p>Please pause on Monday December 7 to remember those who served and those who were lost.</p><p>On that December morning the nation changed in an instant. Nurses, doctors and service members worked through the chaos to care for the wounded and comfort the dying. Their courage is part of the legacy every woman who served carries forward today.</p>
+<p>This year marks eighty five years since that day. Take a quiet moment to remember the lives lost and the loved ones left behind. Fly your flag, light a candle or share a story of service with a younger relative. Remembering is one of the most powerful ways we honor those who gave everything.</p>
+<p class="tw"><b>This week:</b> Call a sister or a Veteran in your life and ask what this day means to her.</p></div>
+</article>
+<article class="feature">
+<figure class="photo a-sister has-img fullpic" style="margin:0"><img alt="Rows of white headstones each adorned with a green wreath and red bow" loading="lazy" src="img/e6-wreaths.jpg"/></figure>
+<div class="text"><p class="tag">Honor Them</p><h4>Wreaths Across America Day</h4>
+<p>On Saturday December 19 volunteers across the country will place wreaths on the graves of Veterans and say each name aloud. It is a quiet and powerful way to spend a December morning with your sisters.</p>
+<ul><li>Arlington National Cemetery begins at 8 a.m. Registration is not required. Tram and shuttle service is limited throughout December.</li><li>Delaware Veterans Memorial Cemetery in Millsboro holds its ceremony at 12 p.m. with wreath placement right after. Parking is limited so please carpool.</li></ul>
+<p class="tw"><b>This week:</b> Choose a cemetery near you, invite a sister and dress warmly.</p></div>
+</article>
+<article class="feature">
+<figure class="photo a-sister has-img fullpic" style="margin:0"><img alt="A towering Christmas tree with red and gold ornaments beneath a glass dome" loading="lazy" src="img/e6-glass-dome-tree.jpg"/></figure>
+<div class="text"><p class="tag">Safe and Merry</p><h4>Keep Your Tree and Candles Safe</h4>
+<p>A dry Christmas tree can catch fire quickly. A few simple habits keep your home merry and safe.</p>
+<ul><li>Water your tree every day.</li><li>Keep it at least three feet from fireplaces, space heaters, candles and heat vents.</li><li>Make sure the tree does not block a door.</li><li>Use lights with a testing lab label and throw away any with broken bulbs or worn wires.</li><li>Turn off tree lights before you go to bed or leave home.</li><li>Never decorate a tree with lit candles.</li><li>Take the tree down after the holidays or when it dries out.</li></ul></div>
+</article>
+<article class="feature">
+<figure class="photo a-sister has-img fullpic" style="margin:0"><img alt="A row of glowing Christmas trees reflected on the water at dusk" loading="lazy" src="img/e6-lit-trees.jpg"/></figure>
+<div class="text"><p class="tag">Sisterhood</p><h4>A Christmas Lights Drive</h4>
+<p>Pile into one car with your sisters, fill a thermos with hot cocoa and turn up the Christmas music. Drive through the neighborhoods and parks in your town that are known for their lights.</p>
+<p>Vote for the best house and end the night with dessert together.</p><p>Before you go make a short list of the best displays near you. Many towns and parks share maps of the brightest neighborhoods. Pack a thermos of cocoa, a box of cookies and a warm blanket for the back seat.</p>
+<p>Choose a driver and a navigator. Then let everyone else enjoy the view. Create a playlist of holiday favorites and sing as loud as you like. Give awards for the brightest house, the most creative display and the most elegant porch.</p>
+<p>A lights drive is a gentle outing for sisters who may not feel up to a crowded party. It is warm, simple and filled with wonder. It reminds us that even in the longest nights there is light all around us.</p></div>
+</article>
+<article class="feature">
+<figure class="photo a-sister has-img fullpic" style="margin:0"><img alt="Gifts wrapped in white paper with twine, pinecones and gold stars" loading="lazy" src="img/e6-white-gifts.jpg"/></figure>
+<div class="text"><p class="tag">Giving</p><h4>Twelve Days of Christmas Kindness</h4>
+<p>From Monday December 14 through Christmas Day try one simple act of kindness each day.</p>
+<ol><li>Call a sister you have not spoken to in months.</li><li>Leave a thank you note for your mail carrier.</li><li>Pay for the coffee of the person behind you.</li><li>Bake an extra batch of cookies for a neighbor.</li><li>Donate a warm coat you no longer wear.</li><li>Send a Christmas card to a Veteran who lives alone.</li><li>Carry groceries or clear a walkway for someone who needs help.</li><li>Offer a sister a ride to an appointment or the store.</li><li>Text a word of encouragement to someone who is grieving.</li><li>Leave a generous tip for your server.</li><li>Share The Valor Weekly with a woman Veteran.</li><li>On Christmas Day tell the people you love exactly why you love them.</li></ol></div>
+</article>
+<article class="feature wide stack">
+<figure class="photo a-sister has-img fullpic" style="margin:0"><img alt="Women reading together in a sunlit library" loading="lazy" src="img/sisterhood-books.jpg"/></figure>
+<div class="text"><p class="tag">Valor Book Club</p><h4>Vibe by Adam Grant</h4>
+<p class="lede">A book about the secrets of strong connections in a lonely world</p>
+<p>Our first Valor Book Club selection is <i>Vibe</i> by Adam Grant. Grant is an organizational psychologist at the Wharton School. The publisher reports that the book became an instant New York Times bestseller after its release on October 13, 2026.</p>
+<p><i>Vibe</i> explores why so many of us feel lonely and how we can build stronger connections. It is a perfect read for women who served. The bonds we formed in uniform can be hard to replace.</p>
+<h5 class="listhead">Four Kinds of Connection</h5>
+<ul><li><b>Associates.</b> People we work with or trade favors with.</li><li><b>Allies.</b> People who share a purpose with us.</li><li><b>Pals.</b> People we share fun and interests with.</li><li><b>Companions.</b> People who truly care for us.</li></ul>
+<p>Grant reminds us that one person can fill more than one role and that a relationship can grow over time. People also tend to feel better when they lean on several people rather than just one.</p>
+<h5 class="listhead">Questions for Your Book Club</h5>
+<ol><li>Which of the four kinds of connection do you have the most of today?</li><li>Who was a companion to you during your time in service?</li><li>What small ritual could you start with a sister this month?</li></ol>
+<p class="tw"><b>This week:</b> Order or borrow a copy and invite two sisters to read along with you.</p></div>
+</article>
+<article class="feature wide stack">
+<figure class="photo a-fashion has-img lookbook" style="margin:0"><img alt="A woman in a gold sequin dress before glowing lights" loading="lazy" src="img/e6-gold-sequin.jpg"/><img alt="A woman in a green sequin jumpsuit holding a vinyl record" loading="lazy" src="img/e6-green-sequin.jpg"/><img alt="A smiling woman in a blush sequin gown" loading="lazy" src="img/e6-mauve-sequin.jpg"/></figure>
+<div class="text"><p class="tag">Fashion</p><h4>The Party Edit</h4>
+<p class="lede">Three ways to shine on New Year's Eve</p>
+<p>The final night of the year deserves a little drama. This season's most beautiful party looks share one secret. Choose a single piece that shimmers and let everything else whisper.</p>
+<h5 class="listhead">Look One · Golden Hour</h5>
+<p>A gold sequin column dress catches every light in the room. Wear your hair long and sleek with a soft smoky eye, a nude lip and long drop earrings. Let the gold do the talking.</p>
+<h5 class="listhead">Look Two · Emerald Jazz Age</h5>
+<p>A green sequin jumpsuit dances from the first toast to the last song. Sweep your hair into an elegant updo and add a statement choker with a classic red lip. A jumpsuit looks just as stunning with heels or flats.</p>
+<h5 class="listhead">Look Three · Rose Gold Glamour</h5>
+<p>A blush sequin gown with soft bell sleeves feels romantic and modern at once. Pair it with cascading waves, crystal hoop earrings and a warm bronzed glow.</p>
+<h5 class="listhead">Style Secrets</h5>
+<ul><li>Let one piece sparkle and keep the rest simple.</li><li>Choose tailoring that lets you move, sit and dance with ease.</li><li>Tuck a pair of flats in your bag for the ride home.</li><li>Borrow from a sister or rent a gown to save money.</li><li>Add an elegant wrap for the cold walk to the car.</li></ul>
+<p>The most luxurious thing you can wear is confidence. Walk into 2027 like the woman of valor you are.</p></div>
+</article>
+<article class="feature">
+<figure class="photo a-fashion has-img fullpic" style="margin:0"><img alt="A smiling woman in a cream wool coat holding a warm drink" loading="lazy" src="img/fashion-coat.jpg" style="object-position:50% 25%"/></figure>
+<div class="text"><p class="tag">Fashion</p><h4>The Trend Report</h4>
+<p class="lede">Three pieces to wear now</p>
+<p>This season the most elegant women are dressing in heritage with a touch of evening glamour. These three pieces will carry you from holiday dinner to the last party of the year.</p>
+<h5 class="listhead">The Black Lace Dress</h5>
+<p>A black lace dress is the party dress of the season. It feels romantic yet refined. Pair it with sheer tights, a sleek heel and a single statement earring.</p>
+<h5 class="listhead">The Pleated Plaid Midi Skirt</h5>
+<p>Choose navy, beige or brown plaid with soft pleats that move as you walk. Wear it with a cashmere sweater and boots for a holiday gathering. For an evening out pair it with a lace top.</p>
+<h5 class="listhead">The Dropped Waist</h5>
+<p>The dropped waist has returned to the runways this season. A seam that sits low at the hip creates a long and graceful line. Look for it in dresses and tunic tops.</p>
+<p>Style note. Instead of a sequin dress you may wear only once choose a sequin top or skirt you can style again and again.</p></div>
+</article>
+<article class="feature">
+<figure class="photo a-beauty has-img fullpic" style="margin:0"><img alt="A woman applying a rich cream to her neck" loading="lazy" src="img/beauty-cream.jpg" style="object-position:50% 30%"/></figure>
+<div class="text"><p class="tag">Valor Favorite Picks</p><h4>Our December Favorites</h4>
+<p class="lede">Three things we love this month</p>
+<h5 class="listhead">The Fragrance</h5>
+<p>Lancôme La Vie Est Belle Very Cherry is a new holiday scent with notes of black cherry, violet leaf and warm oud. It is rich, festive and made for candlelit evenings.</p>
+<h5 class="listhead">The Outfit</h5>
+<p>A black lace dress with sheer tights, a velvet wrap and gold drop earrings. It is timeless, polished and ready for every invitation on your calendar.</p>
+<h5 class="listhead">The Beauty Pick</h5>
+<p>A long wearing lipstick in berry or classic red. Choose a creamy formula with a soft shine that stays beautiful from the first toast to the last dance.</p><p>Each month we will share a few of our favorite finds. If you have a product, a book or a small business owned by a woman Veteran that you would love to see featured please send your suggestion to contact@militarywomenofvalor.org.</p></div>
+</article>
+<article class="feature">
+<figure class="photo a-beauty has-img" style="margin:0"><img alt="Rackelle in sunglasses and a leather jacket overlooking the water" loading="lazy" src="img/rackelle.jpg" style="object-position:50% 25%"/><figcaption>Christmas on the Amalfi Coast</figcaption></figure>
+<div class="text"><p class="tag">Beauty by Rackelle</p><h4>Christmas Day Radiance</h4>
+<p>The most beautiful holiday look is the one that says you rested well and feel at peace. Think luminous skin, a flush of berry and hair with a soft glossy finish.</p>
+<ul><li>Treat your skin to a hydrating mask the night before.</li><li>Press a cream blush in berry or rose onto the apples of your cheeks for a natural winter flush.</li><li>Choose a berry or wine lip and blot once for a velvet finish.</li><li>Sweep a touch of gold shimmer across the center of each lid.</li><li>Smooth a drop of hair oil through the ends for shine.</li></ul><p>Remember that the most beautiful thing you can wear on Christmas morning is your smile. Rest, hydrate and give yourself permission to slow down. True radiance begins from within.</p></div>
+</article>
+<article class="feature">
+<figure class="photo a-fashion has-img fullpic" style="margin:0"><img alt="A woman in a cream coat and plush scarf on a city street lit for the holidays" loading="lazy" src="img/e6-winter-white.jpg" style="object-position:50% 30%"/></figure>
+<div class="text"><p class="tag">Fashion</p><h4>Winter White</h4>
+<p>Nothing feels more luxurious in December than winter white. A cream coat, an ivory sweater or a soft camel scarf brings instant polish to jeans and boots.</p>
+<p>Pair cream with camel, gold or deep burgundy for a look that feels rich without costing a fortune. The best wool coats often wait in secondhand and consignment shops. Shop with a sister and make a day of it.</p><p>To wear winter white with confidence choose fabrics with texture such as wool, cashmere, bouclé and faux fur. Texture keeps an all white look rich and interesting rather than flat. Layer an ivory knit under a cream coat and finish with camel boots and gold earrings.</p>
+<p>Care is simple. Keep a stain pen in your bag and let your coat rest between wears. Store it in a breathable garment bag. A well loved white coat will carry you through many winters.</p></div>
+</article>
+<article class="feature">
+<figure class="photo a-sister has-img fullpic" style="margin:0"><img alt="A woman holding a lit candle in a darkened room" loading="lazy" src="img/e6-candle.jpg" style="object-position:50% 30%"/></figure>
+<div class="text"><p class="tag">Faith</p><h4>The Light of Christmas Eve</h4>
+<p>Christmas Eve holds a hush unlike any other night of the year. In sanctuaries across our region candles are lit one by one until the whole room glows with a single shared light. It is a beautiful picture of sisterhood. No one carries the light alone.</p>
+<p>If you have drifted from church or simply have no one to sit beside this year please invite a sister to a Christmas Eve candlelight service. Sit together. Sing the old carols. Let the quiet do its work on your heart.</p>
+<p>If attending a service is not possible this year light a candle at home. Read the Christmas story aloud, play a favorite carol and sit in the quiet for a few minutes. Let the light remind you that hope is always near.</p><p class="tw"><b>This week:</b> Look up the Christmas Eve service times at a church near you and invite a sister to join you.</p></div>
+</article>
+<article class="feature">
+<figure class="photo a-sister has-img fullpic" style="margin:0"><img alt="A woman holding a warm mug by a rainy cafe window" loading="lazy" src="img/e6-window-mug.jpg" style="object-position:50% 40%"/></figure>
+<div class="text"><p class="tag">You Are Not Alone</p><h4>When Christmas Hurts</h4>
+<p>Not every sister feels merry in December. Grief, distance and old memories can make this season heavy. If that is you please know you are not alone.</p>
+<p>Vet Centers offer free and confidential counseling for eligible Veterans and service members including members of the National Guard and Reserve. Call the Vet Center Call Center any hour of the day or night at <a class="tap" href="tel:+18779278387">1-877-927-8387</a>.</p>
+<p>Please be gentle with yourself this season. It is okay to skip a party, leave early or spend part of the day alone. It is also okay to ask for company. Let one trusted sister know how you are really doing. You do not have to carry this alone.</p><p class="tw"><b>This week:</b> Plan one small comfort for yourself on Christmas Day such as a walk, a call with a sister or a favorite movie.</p></div>
+</article>
+<article class="feature wide">
+<figure class="photo a-food has-img bake-pair" style="margin:0"><img alt="A mother and her two daughters in plaid dresses at a Christmas table" loading="lazy" src="img/e6-family-tree.jpg" style="object-position:50% 30%"/><img alt="Fried eggs on toast with asparagus on a festive breakfast table" loading="lazy" src="img/e6-breakfast.jpg"/></figure>
+<div class="text"><p class="tag">Healthy Food</p><h4>Christmas Morning Spinach and Mushroom Egg Bake</h4>
+<p class="lede">A warm and colorful breakfast you can put together on Christmas Eve. It serves eight.</p>
+<div class="recipe">
+<div><h5>You Will Need</h5><ul><li>10 large eggs</li><li>1 cup milk</li><li>2 cups fresh spinach, chopped</li><li>1 cup sliced mushrooms</li><li>1/2 cup diced red bell pepper</li><li>1/2 cup shredded sharp cheddar</li><li>1/4 cup crumbled feta</li><li>1 teaspoon olive oil</li><li>1/2 teaspoon garlic powder</li><li>1/2 teaspoon salt</li><li>1/4 teaspoon black pepper</li></ul></div>
+<div><h5>Method</h5><ol><li>Heat the oven to 350 degrees and grease a 9 by 13 inch baking dish.</li><li>Warm the oil in a skillet. Cook the mushrooms and pepper for 5 minutes. Add the spinach and stir until it wilts.</li><li>Spread the vegetables in the baking dish.</li><li>Whisk the eggs, milk, garlic powder, salt and pepper. Pour the mixture over the vegetables and top with both cheeses.</li><li>Bake for 35 to 40 minutes until the center is set. Let it rest 5 minutes before cutting.</li><li>To make it ahead cover and refrigerate it on Christmas Eve. Add about 10 minutes to the baking time.</li></ol></div>
+</div></div>
+</article>
+<article class="feature wide">
+<figure class="photo a-food has-img fullpic" style="margin:0"><img alt="A platter of roasted vegetables on a richly patterned table" loading="lazy" src="img/e6-veg-platter.jpg"/></figure>
+<div class="text"><p class="tag">Healthy Food</p><h4>Maple Rosemary Roasted Root Vegetables</h4>
+<p class="lede">A jewel toned side dish for your Christmas table. It serves eight.</p>
+<div class="recipe">
+<div><h5>You Will Need</h5><ul><li>3 large carrots, peeled and cut into 2 inch pieces</li><li>3 parsnips, peeled and cut into 2 inch pieces</li><li>1 medium sweet potato, cubed</li><li>1 red onion, cut into wedges</li><li>2 cups Brussels sprouts, halved</li><li>3 tablespoons olive oil</li><li>2 tablespoons pure maple syrup</li><li>1 tablespoon fresh rosemary, chopped</li><li>1 teaspoon salt</li><li>1/2 teaspoon black pepper</li><li>1/3 cup pomegranate seeds</li></ul></div>
+<div><h5>Method</h5><ol><li>Heat the oven to 425 degrees and line two baking sheets with parchment.</li><li>Toss the vegetables with the oil, rosemary, salt and pepper.</li><li>Spread them in a single layer on both sheets so they roast instead of steam.</li><li>Roast for 25 minutes. Drizzle with the maple syrup and toss.</li><li>Roast 10 to 15 minutes more until tender and golden at the edges.</li><li>Scatter the pomegranate seeds over the top just before serving.</li></ol></div>
+</div></div>
+</article>
+<article class="feature">
+<figure class="photo a-food has-img fullpic" style="margin:0"><img alt="Glasses of a ruby red sparkling drink on a gold tray" loading="lazy" src="img/e6-sparkler.jpg"/></figure>
+<div class="text"><p class="tag">Healthy Food</p><h4>Cranberry Pomegranate Sparkler</h4>
+<p class="lede">A festive drink with no alcohol made for toasting with your sisters. It serves eight.</p>
+<h5 class="listhead">You Will Need</h5>
+<ul><li>2 cups unsweetened cranberry juice</li><li>2 cups pomegranate juice</li><li>1/4 cup fresh lime juice</li><li>2 tablespoons honey</li><li>1 liter sparkling water, chilled</li><li>Fresh cranberries, rosemary sprigs and lime slices for garnish</li></ul>
+<h5 class="listhead">Method</h5>
+<ol><li>Stir the juices and honey in a large pitcher until the honey dissolves.</li><li>Chill for at least one hour.</li><li>Add the sparkling water just before serving.</li><li>Pour over ice and garnish each glass with cranberries, a sprig of rosemary and a slice of lime.</li></ol><p>For a beautiful presentation freeze cranberries and rosemary in ice cube trays the night before. Serve the sparkler in clear glasses so the ruby color shines.</p></div>
+</article>
+<article class="feature">
+<figure class="photo a-food has-img bake-pair" style="margin:0"><img alt="A holiday place setting with a red satin bow and gold flatware" loading="lazy" src="img/e6-red-bow-table.jpg"/><img alt="A long candlelit table dressed with white flowers and greenery" loading="lazy" src="img/e6-table.jpg"/></figure>
+<div class="text"><p class="tag">Gatherings</p><h4>Set an Elegant Christmas Table</h4>
+<p>A beautiful table tells your guests they are cherished. Whether you host a Christmas brunch or a candlelit dinner these touches turn any room into an occasion.</p>
+<ul><li>Begin with a white or cream tablecloth.</li><li>Run a garland of fresh greenery down the center.</li><li>Add white candles of different heights and never leave them burning unattended.</li><li>Bring warmth with gold chargers or napkin rings.</li><li>Write each guest's name on a small card along with one quality you admire in her.</li><li>Keep the centerpiece low so everyone can see one another.</li></ul><p>A beautiful table does not require expensive china. Mix and match plates you already own. Tie each napkin with a ribbon and tuck in a sprig of rosemary or a small ornament. Gather candles of different heights and group them on a mirror or a tray to multiply the glow.</p></div>
+</article>
+<article class="feature">
+<figure class="photo a-sister has-img fullpic" style="margin:0"><img alt="A gift wrapped in kraft paper with a red ribbon and a gingerbread cookie" loading="lazy" src="img/e6-kraft-gift.jpg"/></figure>
+<div class="text"><p class="tag">Gifts</p><h4>Gifts From the Heart Under $20</h4>
+<p>The most treasured gifts are often the simplest.</p>
+<ul><li>A jar of homemade cocoa mix tied with ribbon</li><li>A framed photo of the two of you</li><li>A handwritten recipe card of your favorite dish</li><li>A small journal with a note on the first page</li><li>A coupon for a coffee date or a walk together</li></ul><p>A heartfelt gift says I see you and I thought of you. It does not need a large price tag. Wrap it in kraft paper, tie it with a red ribbon and tuck in a sprig of pine or a cinnamon stick for a touch of luxury.</p>
+<p>Most of all include a handwritten note. Tell your sister what she means to you and one thing she did this year that made a difference in your life. Years from now that note may be the gift she treasures most.</p>
+<p>If you are short on time consider a gift of service. Offer to babysit for an evening, cook a meal or help with a project around the house. Time is the most generous gift of all.</p></div>
+</article>
+<article class="feature">
+<figure class="photo a-sister has-img fullpic" style="margin:0"><img alt="A smiling woman holding her new curly brown puppy" loading="lazy" src="img/e6-puppy.jpg" style="object-position:50% 30%"/></figure>
+<div class="text"><p class="tag">Gifts</p><h4>The Valor Gift Guide</h4>
+<p>Thoughtful gifts for the women you love at every price.</p>
+<h5 class="listhead">Under $25</h5>
+<ul><li>A cozy pair of knit socks and a scented candle</li><li>A pretty journal with a heartfelt note inside</li><li>A loose leaf tea sampler with a favorite mug</li></ul>
+<h5 class="listhead">Under $50</h5>
+<ul><li>A soft cashmere blend scarf in winter white or burgundy</li><li>A spa set with bath soak and lotion</li><li>A framed photo of a favorite memory</li></ul>
+<h5 class="listhead">A Little Splurge</h5>
+<ul><li>A day at a spa with a sister</li><li>Tickets to a holiday concert or play</li><li>A piece of fine jewelry such as gold hoops or a pendant</li><li>A new furry friend adopted from a local shelter, chosen together and only when she is ready</li></ul>
+<p>Look for small businesses owned by women Veterans. Every purchase helps a sister build her dream.</p></div>
+</article>
+<article class="feature">
+<figure class="photo a-fashion has-img fullpic" style="margin:0"><img alt="Three women shopping together on a snowy evening with gifts and coffee" loading="lazy" src="img/e6-three-shopping.jpg" style="object-position:50% 30%"/></figure>
+<div class="text"><p class="tag">Shopping</p><h4>Smart Christmas Shopping</h4>
+<p>The savviest shoppers plan before they spend. These habits stretch every holiday dollar.</p>
+<ul><li>Always ask about a military discount. Many stores and restaurants honor one.</li><li>Write down every name and a spending limit before you shop.</li><li>Compare prices at two or three stores and sign up for store emails for extra coupons.</li><li>Save the sales after Christmas for wrapping paper, cards and decorations for next year.</li><li>Buy only from websites you know. Never pay with a gift card or wire transfer when a seller asks.</li></ul><p>Honorably discharged Veterans can shop the military exchange websites online. Verify your eligibility once and shop all four exchanges. Uniforms, alcohol and tobacco are not included.</p>
+<p>Finally shop with a sister when you can. A second opinion saves money, keeps you on budget and turns an errand into a memory.</p></div>
+</article>
+<article class="feature">
+<figure class="photo a-beauty has-img fullpic" style="margin:0"><img alt="A candlelit spa setting with a rose petal foot soak" loading="lazy" src="img/beauty-soak.jpg"/></figure>
+<div class="text"><p class="tag">Give Back</p><h4>Fill a Spa Basket for a Sister</h4>
+<p>The VA Wilmington Health Care System lists spa baskets for female Veterans among the gifts it welcomes. Gather your sisters and fill a basket with new lotions, bath products, a soft blanket and a gift card. Then deliver it together.</p>
+<p>Items must be new and homemade food is not accepted. Please call Voluntary Service at <a class="tap" href="tel:+13029942511">302-994-2511</a> extension 34545 before you drop off your gift.</p><p>A spa basket is a beautiful reminder that someone cares. Consider adding a soft pair of socks, a scented candle, a journal and a handwritten card. Wrap the basket in cellophane and tie it with a wide ribbon. If you cannot visit a VA medical center this season you might fill a basket for a sister in your own community who is going through a hard time.</p></div>
+</article>
+<article class="feature">
+<figure class="photo a-sister has-img fullpic" style="margin:0"><img alt="A woman arranging pictures on a large white poster board" loading="lazy" src="img/e6-visionboard.jpg"/></figure>
+<div class="text"><p class="tag">New Year</p><h4>A Sisters Vision Board Night</h4>
+<p>Before the ball drops on Thursday December 31 gather your sisters for a vision board night. Bring magazines, scissors, glue and poster board. Cut out the words and pictures that speak to the year you want.</p>
+<p>Share your boards and promise to cheer each other on all year long.</p><p>Set the mood with soft music, a pot of tea and a table covered with magazines, markers and glitter. Ask each sister to choose three words for the year ahead. Then let her build her board around those words.</p>
+<p>Think beyond resolutions. Include the places you want to see, the habits you want to build, the people you want to spend time with and the woman you are becoming. Add photos, quotes and colors that make you feel strong.</p>
+<p>When the boards are finished take a photo of each one. Hang yours where you will see it every day. Plan to gather again in the spring to celebrate how far you have come.</p></div>
+</article>
+<article class="feature">
+<figure class="photo a-sister has-img fullpic" style="margin:0"><img alt="A New Year sign held before a Christmas tree trimmed in gold" loading="lazy" src="img/e6-ny-sign.jpg"/></figure>
+<div class="text"><p class="tag">Resource Connection Hub</p><h4>Your New Year Health Checklist</h4>
+<p>Start 2027 connected to the care you earned.</p>
+<ul><li><b>Enroll in VA health care.</b> Apply online, by phone, by mail or in person. Call <a class="tap" href="tel:+18772228387">877-222-8387</a> Monday through Friday from 8 a.m. to 8 p.m. Eastern. Most decisions arrive in less than a week.</li><li><b>Call or text the Women Veterans Call Center.</b> It is free and confidential at <a class="tap" href="tel:+18558296636">1-855-829-6636</a>. Hours are Monday through Friday from 8 a.m. to 10 p.m. and Saturday from 8 a.m. to 6:30 p.m. Eastern except federal holidays. Staff can help you enroll, make an appointment, refill a prescription or reach the Women Veterans Program Manager near you.</li><li><b>Talk to someone any hour.</b> The Vet Center Call Center is open around the clock at <a class="tap" href="tel:+18779278387">1-877-927-8387</a>.</li></ul></div>
+</article>
+<article class="feature wide stack">
+<figure class="photo a-sister has-img lookbook" style="margin:0"><img alt="A joyful woman in a sequin top with gold star balloons and confetti" loading="lazy" src="img/e6-balloons.jpg"/><img alt="Two laughing women with Happy New Year party props before gold tinsel" loading="lazy" src="img/e6-ny-props.jpg"/><img alt="Two smiling women in sequins before a gold tinsel curtain" loading="lazy" src="img/e6-ny-tinsel.jpg"/><img alt="Three women raising a toast beside a small Christmas tree" loading="lazy" src="img/e6-ny-toast.jpg"/><img alt="A gold Happy New Year garland with gold and silver balloons" loading="lazy" src="img/e6-ny-garland.jpg"/><img alt="A woman in a gold sequin dress trimming a Christmas tree" loading="lazy" src="img/e6-ny-tree-sequin.jpg"/></figure>
+<div class="text"><p class="tag">Ring In 2027</p><h4>New Year's Plans and Ideas</h4>
+<p>How you welcome the new year sets the tone for the months ahead. Here are lovely ways to celebrate with your sisters.</p>
+<ul><li><b>Host a New Year's Eve watch party.</b> Serve the Cranberry Pomegranate Sparkler, play your favorite music and count down together.</li><li><b>Write a letter to your future self.</b> Seal it and open it next December.</li><li><b>Share three wins and three hopes.</b> Let each sister name what she is proud of this year and what she hopes for next year.</li><li><b>Start the year outdoors.</b> Delaware State Parks has hosted free First Day Hikes on New Year's Day in past years. Check your state parks website for this year's list and invite a sister.</li><li><b>Choose one word for 2027.</b> Peace, courage, joy or rest. Write it where you will see it every morning.</li></ul></div>
+</article>
+</div>
+<div class="givebox">
+<img alt="A navy gift box tied with a gold satin ribbon" loading="lazy" src="img/e6-navy-gift.jpg"/>
+<div>
+<p class="eyebrow">Year End Giving</p>
+<h3>The Because She Served Building Fund</h3>
+<p>As the year comes to a close please consider a gift to the Because She Served Building Fund. Your generosity helps us work toward land and a future shelter for women Veterans. Please visit our website to give.</p>
+<p>Every gift brings us closer to a safe and welcoming home where women Veterans can rest, heal and plan their next chapter. Whether you give five dollars or five hundred your generosity makes a lasting difference. Thank you for standing with the women who served.</p><p><a class="givebtn" href="https://www.militarywomenofvalor.org" rel="noopener" target="_blank">Give Today</a></p>
+</div>
+</div>
+</div>
+<section class="duo inner">
+<div>
+<p class="eyebrow">Events Near You</p>
+<h3>December 2026</h3>
+<figure class="sisbanner evbanner"><img alt="Two smiling women in winter hats carrying shopping bags" loading="lazy" src="img/e6-two-women-bags.jpg"/></figure>
+<ul class="cal st">
+<li><time><b>TBA</b></time><div><h4>Events Coming From Lena</h4><p class="note">Lena will send the December events for this section.</p></div></li>
+</ul>
+<p class="calnote">Event details are provided by each host and are subject to change. Please confirm before attending.</p>
+</div>
+</section>
 <section class="who" id="who">
   <div class="inner whowrap">
     <div class="whohead">
