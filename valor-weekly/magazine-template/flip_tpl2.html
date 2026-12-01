@@ -1,0 +1,310 @@
+<title>The Valor Magazine</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@400;500;600&family=Oswald:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, a luxury holiday magazine
+   IDEA a printed glossy magazine you hold and turn
+   PICTURE full bleed photographs, the cover woman in navy satin
+   COLOUR deep navy stage, ivory paper, gold, rose
+   TYPE Bodoni Moda + EB Garamond, Jost for small labels
+   LAYOUT two page spreads on a laptop, one page at a time on a phone */
+:root{color-scheme:light;--stage:#0e1430;--paper:#fbf7ef;--ink:#1d1b1a;--navy:#1b2547;--gold:#b8913a;--rose:#9d4f64;--muted:#5d5852}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%;margin:0}
+body{background:radial-gradient(ellipse at 50% 30%,#1c2550 0%,var(--stage) 70%);color:var(--ink);font:16px/1.6 "EB Garamond",Garamond,Georgia,serif;overflow:hidden}
+.stage{position:fixed;inset:0;display:grid;grid-template-rows:1fr auto;padding:max(12px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.bookwrap{display:grid;place-items:center;perspective:2400px;min-height:0}
+.book{position:relative;display:flex;box-shadow:0 30px 60px rgba(0,0,0,.45);transform-style:preserve-3d}
+.slot{position:relative;width:var(--pw);height:var(--ph);background:var(--paper);overflow:hidden}
+.slot.empty{background:transparent;box-shadow:none}
+.book.spread .slot.left{box-shadow:inset -18px 0 24px -16px rgba(0,0,0,.28)}
+.book.spread .slot.right{box-shadow:inset 18px 0 24px -16px rgba(0,0,0,.28)}
+.leaf{position:absolute;top:0;width:var(--pw);height:var(--ph);transform-style:preserve-3d;z-index:5}
+.leaf .face{position:absolute;inset:0;backface-visibility:hidden;overflow:hidden;background:var(--paper)}
+.leaf .back{transform:rotateY(180deg)}
+.pg{position:absolute;inset:0;overflow:hidden;background:var(--paper)}
+.pg .inner{position:absolute;inset:0;overflow-y:auto;padding:clamp(22px,5%,46px) clamp(20px,7%,52px) 54px;scrollbar-width:thin}
+.full{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.kick{font:600 11px/1.3 Jost,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
+h2{font:700 clamp(26px,3.4vh,40px)/1.08 "Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;letter-spacing:-.01em;margin:0 0 14px;color:var(--navy)}
+.lede{font:italic 500 19px/1.4 "Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;color:var(--rose);margin:0 0 14px}
+.copy{font-size:15.5px}
+.copy p{margin:0 0 11px}
+.copy.dc>p:first-of-type::first-letter{float:left;font:900 3.6em/.82 "Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;color:var(--rose);padding:5px 8px 0 0}
+.letter .copy>p:first-of-type::first-letter,.copy .crisisbox p::first-letter{all:unset}
+.copy h5,.copy .listhead{font:600 11px/1.3 Jost,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin:16px 0 6px}
+.copy ul,.copy ol{margin:0 0 12px;padding-left:20px}
+.copy li{margin:0 0 5px}
+.copy .tw{font-style:italic;color:var(--rose);border-top:1px solid #e3d8c3;padding-top:10px}
+.copy .tw b{font:600 11px Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-style:normal;margin-right:6px}
+.copy a{color:var(--navy)}
+.copy .recipe{display:grid;grid-template-columns:1fr 1.25fr;gap:16px}
+.copy .recipe ul,.copy .recipe ol{font-size:14.5px}
+.copy .playlist{list-style:none;padding:0}
+.copy .playlist li{border-top:1px solid #e3d8c3;padding:7px 0}
+.copy .playlist i{font:italic 500 18px "Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;display:block}
+.copy .playlist small{font:500 11px Jost,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.copy .vplay{list-style:disc;padding-left:22px}.copy .vplay li{border-top:0;padding:3px 0}
+.copy .sislist li::before{content:""!important;width:12px!important;height:12px!important;top:9px!important;left:10px!important}
+.copy .crisisbox{background:var(--navy);color:#fff;padding:14px 16px;margin-top:10px}
+.copy .crisisbox a{color:#f3dc9c}
+.copy .cb-label{font:600 10px Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#e6c97a}
+.copy .cb-title{font:700 20px "Bodoni Moda",Didot,"Bodoni 72",Georgia,serif}
+.copy .sislist{list-style:none;padding:0;counter-reset:s}
+.copy .sislist li{counter-increment:s;margin:0 0 14px;padding-left:44px;position:relative}
+.copy .sislist li::before{content:counter(s);position:absolute;left:0;top:2px;width:32px;height:32px;border-radius:50%;background:var(--gold);color:#fff;display:grid;place-items:center;font:700 16px "Bodoni Moda",Didot,"Bodoni 72",Georgia,serif}
+.copy .sislist h4{font:700 19px "Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;color:var(--navy);margin:0 0 4px}
+.copy .rise{background:var(--navy);color:#fff;text-align:center;font:italic 500 20px "Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;padding:12px}
+.copy .cal{list-style:none;padding:0}
+.copy .cal li{display:grid;grid-template-columns:52px 1fr;gap:12px;border-top:1px solid #e3d8c3;padding:10px 0}
+.copy .cal time{background:var(--navy);color:#fff;text-align:center;font:600 13px Jost,sans-serif;padding:6px 0;align-self:start}
+.copy .cal h4{font:700 17px "Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;margin:0}
+.copy .calnote{font-size:13px;color:var(--muted)}
+.copy .whorow{display:grid;gap:8px}
+.copy .pillar h4{font:700 18px "Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;color:var(--navy);margin:8px 0 4px}
+.copy .roles{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0}
+.copy .roles li{border:1px solid var(--gold);padding:3px 10px;font:500 12px Jost,sans-serif;letter-spacing:.08em}
+.copy .signature{font:italic 500 28px "Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;color:var(--rose);margin:0}
+.copy .sign .name{font:700 20px "Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;margin:0}
+.copy hr{border:0;border-top:1px solid #e3d8c3;margin:16px 0}
+.copy .givebtn{display:inline-block;background:var(--gold);color:#fff;text-decoration:none;font:600 12px Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;padding:10px 18px}
+.folio{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;padding:12px clamp(20px,7%,52px);font:500 10px Jost,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);background:linear-gradient(transparent,var(--paper) 40%)}
+.photo .cap{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:70px 8% 34px;background:linear-gradient(transparent,rgba(9,12,30,.86));color:#fff}
+.photo .cap .kick{color:#e6c97a}
+.photo .cap h2{color:#fff;font-size:clamp(30px,4.4vh,50px)}
+.collage{position:absolute;inset:0;display:grid;gap:3px;background:var(--paper)}
+.collage img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.collage.c2{grid-template-rows:1fr 1fr}
+.collage.c3{grid-template-columns:1fr 1fr;grid-template-rows:1.3fr 1fr}.collage.c3 img:first-child{grid-column:1 / -1}
+.collage.c6{grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,1fr)}
+.cover .mast{position:absolute;top:0;left:0;right:0;padding:5% 6% 0;text-align:center;color:#fff;background:linear-gradient(rgba(6,9,26,.55),transparent)}
+.cover .pre{font:600 11px Jost,sans-serif;letter-spacing:.34em;text-transform:uppercase;margin:0;color:#e6c97a}
+.cover h1{font:900 clamp(44px,9.6vh,104px)/.9 "Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;margin:6px 0 0;letter-spacing:-.02em}
+.cover h1 span{display:block;font:500 clamp(14px,2vh,22px)/1.6 Jost,sans-serif;letter-spacing:.62em;text-transform:uppercase;margin-top:6px}
+.cover .ed{font:italic 500 16px "Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;margin:6px 0 0;color:#f3e7c8}
+.cover .lines{position:absolute;left:6%;bottom:16%;list-style:none;margin:0;padding:0;color:#fff;max-width:46%}
+.cover .lines li{font:700 clamp(15px,2.2vh,22px)/1.2 "Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;margin:0 0 9px;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+.cover .lines li:first-child{font-size:clamp(24px,3.6vh,38px);color:#f3dc9c}
+.cover .greet{position:absolute;right:6%;bottom:5%;margin:0;text-align:right;font:italic 500 clamp(15px,2.2vh,22px)/1.25 "Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+.toc{list-style:none;padding:0;margin:0;columns:1}
+.toc li{display:flex;justify-content:space-between;gap:12px;border-top:1px solid #e3d8c3;padding:.35em 0;font:600 calc(var(--fs) * .92)/1.25 "Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;color:var(--navy);cursor:pointer}
+.toc .g{font:500 10px Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);white-space:nowrap;align-self:center}
+.letter .lettimg{width:100%;height:30%;object-fit:cover;display:block;margin:0 0 16px}
+.back{background:var(--navy);color:#fff}
+.back .help{padding:9% 8% 0;text-align:center}
+.back .help .eyebrow{font:600 11px Jost,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:#e6c97a}
+.back .help h3{font:700 32px "Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;margin:6px 0 10px}
+.back .help dl{margin:16px 0 0;display:grid;gap:10px}
+.back .help dt{font:600 11px Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#e6c97a}
+.back .help dd{margin:0;font:700 22px "Bodoni Moda",Didot,"Bodoni 72",Georgia,serif}
+.back .help a{color:#fff}
+.back .foot{position:absolute;left:0;right:0;bottom:0;padding:0 8% 22px;text-align:center;font-size:11.5px;line-height:1.5;color:#d9dcea}
+.back .foot .motto{font:italic 500 18px "Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;color:#f3dc9c}
+.back .foot p{margin:6px auto!important;font-size:11px!important;color:#d9dcea!important}
+.back .foot a{color:#f3dc9c}
+.bar{display:flex;justify-content:center;align-items:center;gap:14px;padding:10px 0 max(12px,env(safe-area-inset-bottom,0px));color:#e9e3d4;font:500 12px Jost,sans-serif;letter-spacing:.18em;text-transform:uppercase}
+.bar button{width:44px;height:44px;border-radius:50%;border:1px solid rgba(230,201,122,.6);background:transparent;color:#f3dc9c;font:20px Georgia,serif;cursor:pointer}
+.bar button:hover{background:rgba(230,201,122,.15)}
+.bar button:disabled{opacity:.3;cursor:default}
+.bar .home{width:auto;border-radius:22px;padding:0 16px;font:600 11px Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+
+:root{--sheet:#FFFDF8;--rose-deep:#A8677A;--wine:#8E2C3A;--display:"Bodoni Moda",Didot,Georgia,serif;--label:"Bodoni Moda",Didot,Georgia,serif}
+.gift{position:fixed;inset:0;z-index:50;background:radial-gradient(ellipse at 50% 30%,#fbf5e8 0%,#efe4cf 80%);min-height:100%;overflow:auto;font-family:var(--display);padding:max(16px,env(safe-area-inset-top,0px)) 16px max(16px,env(safe-area-inset-bottom,0px))}
+.gift p{margin:0}
+.gift .note{color:#A3162B}
+.gift .signature,.gift .sigtitle{color:#A3162B}
+.env .sheet span,.env .sheet .ttl,.env .sheet .wel,.env .sheet .tyfs,.env .sheet span small{color:#A3162B}
+/*GIFTCSS*/
+/* the card that rises from the envelope: every line sized to the card so it always fits */
+.env{container-type:inline-size}
+.env .sheet{padding:5.5cqw 4cqw 0!important;place-items:start center!important}
+.env .sheet>span{gap:1.2cqw!important;width:100%}
+.env .sheet .wel{font-size:3.6cqw!important;line-height:1.2!important;color:#A3162B!important}
+.env .sheet .ttl{font-size:6.6cqw!important;line-height:1.1!important;white-space:nowrap;color:#A3162B!important}
+.env .sheet .tyfs{font-size:3.4cqw!important;line-height:1.25!important;white-space:nowrap;color:#A3162B!important}
+.env .sheet span small{font-size:3.1cqw!important;line-height:1.3!important;max-width:none!important;color:#A3162B!important}
+
+.music{display:flex;height:44px;align-items:center;gap:8px;border:1px solid rgba(230,201,122,.6);background:rgba(14,20,48,.8);color:#f3dc9c;border-radius:22px;padding:8px 14px;font:600 11px Jost,sans-serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
+.music svg{width:16px;height:16px;fill:currentColor}
+.pg .inner{--fs:17px}
+.copy{font-size:var(--fs)}
+.lede{font-size:calc(var(--fs) * 1.2)}
+.figcap{position:absolute;top:18px;left:0;right:0;text-align:center;margin:0}
+.figcap{font:italic 500 20px "Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.7)}
+.g4{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:3px;background:var(--paper)}
+.g4 img{width:100%;height:100%;object-fit:cover}
+.framed{display:flex;flex-direction:column}
+.framed .frame{display:flex;flex-direction:column;gap:3px;flex:0 0 auto}
+.framed .frame img{width:100%;height:auto;display:block;object-fit:cover}
+.framed .frame{max-height:62%;overflow:hidden}
+.pq{margin:6px 0 0;padding:14px 0 0;border-top:2px solid var(--gold);font:italic 500 calc(var(--fs) * 1.55)/1.3 "Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;color:var(--rose)}
+.ftip{margin:14px 0 0;padding-top:12px;border-top:2px solid var(--gold);font:italic 400 calc(var(--fs) * .95)/1.5 "EB Garamond",Garamond,Georgia,serif;color:var(--ink)}
+.h2s{font-size:clamp(20px,2.6vh,28px)!important}
+.inset{position:absolute;right:6%;top:6%;width:40%;aspect-ratio:3/4;object-fit:cover;border:6px solid var(--paper);box-shadow:0 10px 24px rgba(0,0,0,.4);transform:rotate(2deg)}
+.fcap{margin:0;padding:8px clamp(20px,7%,52px) 0;font:italic 500 15px "Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;color:var(--muted)}
+.framed .fx{flex:1 1 auto;overflow:hidden;padding:clamp(18px,4%,34px) clamp(20px,7%,52px) 50px;--fs:17px}
+.framed .fx h2{font-size:clamp(26px,3.6vh,42px)}
+.framed .fx .copy p{margin:0 0 10px}
+
+.bar .music{width:auto;border-radius:22px;padding:0 14px;font:600 11px Jost,sans-serif;letter-spacing:.16em;white-space:nowrap}
+
+/* Cover: the woman is the star. Photo sits under a slim masthead, all lines in the dark left column */
+.pg.cover{background:#080b11}
+.cover .full{top:auto;bottom:0;height:87%;object-fit:contain;object-position:100% 100%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 12%,#000 94%,transparent),linear-gradient(180deg,transparent 0,#000 8%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0,#000 12%,#000 94%,transparent),linear-gradient(180deg,transparent 0,#000 8%);mask-composite:intersect}
+@media (max-width:600px){.cover .full{object-fit:cover;object-position:62% 100%}.cover .lines{max-width:30%}}
+.cover .mast{padding:3.2% 5% 0;background:none;text-align:left}
+.cover .pre{font-size:9px;letter-spacing:.3em}
+.cover h1{font:900 clamp(30px,5.4vh,58px)/.95 "Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;margin:4px 0 0;display:flex;align-items:baseline;gap:.35em;flex-wrap:wrap}
+.cover h1 span{display:inline;font:500 clamp(10px,1.3vh,14px)/1 Jost,sans-serif;letter-spacing:.5em;margin:0}
+.cover .ed{font-size:12px;margin-top:4px}
+.cover .lines{left:5%;top:24%;bottom:auto;max-width:27%}
+.cover .lines li{font:600 clamp(11px,1.45vh,15px)/1.25 "Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;margin:0 0 12px;padding-top:10px;border-top:1px solid rgba(230,201,122,.45);text-shadow:none}
+.cover .lines li:first-child{font:italic 600 clamp(16px,2.3vh,24px)/1.15 "Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;border-top:0;padding-top:0}
+.cover .greet{right:5%;bottom:3.5%;font-size:clamp(12px,1.6vh,16px);text-shadow:none}
+
+/* contents and the inside hero page */
+.tcols{columns:2;column-gap:28px}
+.tsec{break-inside:avoid;margin:0 0 14px}
+.tsec h3{font:600 10px/1.3 Jost,sans-serif;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin:0 0 4px;padding-bottom:4px;border-bottom:1px solid var(--gold)}
+.tsec .toc li{font:500 calc(var(--fs) * .78)/1.25 "Bodoni Moda",Didot,Georgia,serif;padding:.32em 0;border-top:0;border-bottom:1px solid #ece3d2}
+.tsec .toc .g{font:500 calc(var(--fs) * .62) Jost,sans-serif;letter-spacing:.06em}
+.pg.hero{background:#080b11}
+.herofull{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:50% 50%}
+.herocap{position:absolute;left:0;right:0;bottom:0;padding:18px 7% 22px;color:#fff;background:linear-gradient(transparent,rgba(8,11,17,.9) 45%)}
+.herocap .kick{color:#e6c97a}
+.herocap h2{color:#fff;font-size:clamp(22px,3vh,32px);margin:0 0 2px}
+.herocap p:last-child{margin:0;font:italic 400 16px "EB Garamond",Garamond,Georgia,serif;color:#f3e7c8}
+.copy{line-height:1.55}
+@media (max-width:600px){
+.cover .full{top:17%;bottom:auto;height:auto;width:100%;aspect-ratio:.745;object-fit:contain;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 6%,#000 92%,transparent);mask-image:linear-gradient(180deg,transparent 0,#000 6%,#000 92%,transparent)}
+.cover .lines{left:6%;right:6%;top:auto;bottom:4%;max-width:none;display:flex;flex-wrap:wrap;justify-content:center;gap:2px 0;text-align:center}
+.cover .lines li{border:0;padding:0;margin:0;font-size:11.5px}
+.cover .lines li:not(:first-child):not(:nth-child(2))::before{content:"\00B7";color:#e6c97a;margin:0 7px}
+.cover .lines li:first-child{flex-basis:100%;margin-bottom:4px;font-size:19px}
+.cover .greet{display:none}
+.tcols{columns:1}
+}
+
+/* Vogue style cover: one giant masthead, full bleed portrait, cover lines on the sides, the headline across the hem, barcode lower left */
+.pg.cover{background:#080b11}
+.pg.cover .full{position:absolute;left:0;right:0;bottom:0;top:auto;width:100%;height:calc(100% - var(--pw) * .17);object-fit:cover;object-position:58% 0%;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 7%);mask-image:linear-gradient(180deg,transparent 0,#000 7%)}
+.cover .mast{position:absolute;top:0;left:0;right:0;padding:1.5% 4% 0;text-align:center;background:none}
+.cover .mast h1{display:block;font:400 calc(var(--pw) * .255)/.86 "Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;letter-spacing:.02em;margin:0;color:#fff;text-shadow:none}
+.cover .mast .ed{position:absolute;right:5%;top:calc(var(--pw) * .235);font:600 clamp(8px,1vh,11px) Jost,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#fff;font-style:normal;margin:0}
+.cl{position:absolute;top:44%;color:#fff;text-transform:uppercase;font-family:Jost,sans-serif;max-width:30%}
+.cl p{margin:0;font:600 clamp(16px,2.5vh,27px)/1 Jost,sans-serif;letter-spacing:.01em}
+.cl span{display:block;margin:6px 0 16px;font:500 clamp(8px,1.05vh,11px)/1.3 Jost,sans-serif;letter-spacing:.08em}
+.cl .sm{font-size:clamp(11px,1.5vh,16px);line-height:1.05}
+.cl-left{left:4.5%}
+.cl-right{right:4.5%;text-align:right}
+.hero-line{position:absolute;left:0;right:0;bottom:6%;text-align:center;color:#fff;padding:0 4%}
+.hero-line h2{font:300 clamp(30px,6.2vh,68px)/1 Jost,sans-serif;letter-spacing:.02em;color:#fff;margin:0 0 8px}
+.hero-line p{margin:0 auto;max-width:72%;font:600 clamp(8px,1.15vh,12px)/1.35 Jost,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.barcode{position:absolute;left:3.5%;bottom:2.2%;background:#fff;padding:4px 6px 3px;width:clamp(70px,13%,110px);color:#111;text-align:center}
+.barcode svg{display:block;width:100%;height:auto}
+.barcode p{margin:0;font:600 6px/1.3 Jost,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.barcode .bc-bot{font:italic 500 7px "Bodoni Moda",Georgia,serif;text-transform:none;letter-spacing:0}
+/* folios: page number only, outer corner, like a printed magazine */
+.folio{justify-content:flex-end;background:none;padding:10px clamp(18px,5%,40px);font:500 10px Jost,sans-serif;letter-spacing:.08em}
+.folio.odd{justify-content:flex-start}
+.book:not(.spread) .folio{justify-content:flex-end}
+@media (max-width:600px){.hero-line{bottom:12%}.hero-line h2{font-size:30px}.barcode{width:64px;bottom:1.5%}}
+
+/* cover lines: narrow condensed type set in the dark space above her shoulders, clear of the gown */
+.cl{top:19%!important;max-width:23%!important;font-family:Oswald,"Arial Narrow",sans-serif}
+.cl p{font:500 max(14px,calc(var(--pw) * .036))/1.02 Oswald,"Arial Narrow",sans-serif!important;letter-spacing:.02em}
+.cl span{font:400 max(9px,calc(var(--pw) * .016))/1.3 Oswald,"Arial Narrow",sans-serif!important;letter-spacing:.06em;margin:5px 0 14px!important}
+.cl .sm{font-size:max(11px,calc(var(--pw) * .026))!important}
+.cl-left{left:4%!important}
+.cl-right{right:4%!important}
+
+@media (max-width:600px){.bar{gap:8px}.bar .music{width:44px;padding:0}#count{font-size:10px;text-align:center}.music span{display:none}.music{width:44px;padding:0;justify-content:center}.copy .recipe{grid-template-columns:1fr}.pg .inner{padding:22px 20px 54px}}
+@media (prefers-reduced-motion:reduce){.leaf{display:none}}
+</style>
+
+<!--GIFT-->
+<div class="stage">
+  <div class="bookwrap"><div class="book" id="book"></div></div>
+  <div class="bar"><button id="prev" aria-label="Previous page">&#8249;</button><span id="count">Cover</span><button id="next" aria-label="Next page">&#8250;</button><button class="home" id="toc">Contents</button></div>
+</div>
+<div id="src" hidden>
+<!--PAGES-->
+</div>
+<script>
+{
+const P=[...document.querySelectorAll('#src .pg')].map(e=>e.outerHTML);
+const N=P.length, book=document.getElementById('book');
+let spread=false, idx=0, busy=false;
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function size(){
+  const vw=innerWidth-32, vh=innerHeight-90;
+  let ph=Math.min(vh,1100), pw=ph*0.72;
+  spread = vw>=900 && pw*2<=vw;
+  if(!spread){pw=Math.min(vw,pw); ph=Math.min(vh,pw/0.72); if(innerWidth<600){pw=vw;ph=vh}}
+  if(spread && pw*2>vw){pw=vw/2;ph=pw/0.72}
+  document.documentElement.style.setProperty('--pw',pw+'px');
+  document.documentElement.style.setProperty('--ph',ph+'px');
+}
+// spread index: 0 = cover alone on right; then pairs (1,2),(3,4)...
+const left=i=>spread?(i===0?-1:i%2?i:i-1):i;
+function view(i){ // returns [leftPage,rightPage] for spread or [page]
+  if(!spread) return [i];
+  const l=left(i); return [l, l+1<N?l+1:-1];
+}
+function slot(n,cls){return `<div class="slot ${cls}${n<0?' empty':''}">${n>=0?P[n]:''}</div>`}
+function render(){
+  book.className='book'+(spread?' spread':'');
+  const v=view(idx);
+  book.innerHTML = spread? slot(v[0],'left')+slot(v[1],'right') : slot(v[0],'');
+  bind();
+  const lab=spread? (v[0]<0?'Cover':`${v[0]}${v[1]>0?' to '+v[1]:''}`) : (idx===0?'Cover':'Page '+idx);
+  document.getElementById('count').textContent=lab+' of '+(N-1);
+  document.getElementById('prev').disabled=idx===0;
+  document.getElementById('next').disabled=spread? view(idx)[1]<0||view(idx)[1]>=N-1 : idx>=N-1;
+}
+function fit(root){root.querySelectorAll('.pg .inner,.pg .fx').forEach(el=>{let f=el.classList.contains('fx')?24:21;el.style.setProperty('--fs',f+'px');while(el.scrollHeight>el.clientHeight+2&&f>13.5){f-=.5;el.style.setProperty('--fs',f+'px')}})}
+function bind(){fit(book);book.querySelectorAll('.toc li').forEach(li=>li.onclick=()=>{const n=+li.dataset.go;if(n)goTo(spread&&n%2===0?n:n)})}
+const tocTargets=[];
+{let t=0;document.querySelectorAll('#src .pg').forEach((p,n)=>{if(p.classList.contains('photo'))tocTargets.push(n)})}
+// first entries: sisters corner photo etc. map toc entries in order to photo pages
+function stepNext(){ if(!spread) return idx+1; const v=view(idx); return v[1]<0?idx:(v[1]+1) }
+function stepPrev(){ if(!spread) return idx-1; const l=left(idx); return l<=1?0:l-2 }
+function turn(dir,target){
+  if(busy) return; if(target<0||target>=N) return;
+  if(calm){idx=target;render();return}
+  busy=true;
+  const old=view(idx); idx=target; const nw=view(idx);
+  const leaf=document.createElement('div'); leaf.className='leaf';
+  if(spread){
+    if(dir>0){ book.innerHTML=slot(old[0],'left')+slot(nw[1],'right');
+      leaf.style.left='var(--pw)'; leaf.style.transformOrigin='left center';
+      leaf.innerHTML=`<div class="face">${old[1]>=0?P[old[1]]:''}</div><div class="face back">${nw[0]>=0?P[nw[0]]:''}</div>`;
+    } else { book.innerHTML=slot(nw[0],'left')+slot(old[1],'right');
+      leaf.style.left='0'; leaf.style.transformOrigin='right center';
+      leaf.innerHTML=`<div class="face">${old[0]>=0?P[old[0]]:''}</div><div class="face back">${nw[1]>=0?P[nw[1]]:''}</div>`;
+    }
+  } else {
+    book.innerHTML=slot(dir>0?nw[0]:old[0],'');
+    leaf.style.left='0'; leaf.style.transformOrigin='left center';
+    leaf.innerHTML=dir>0?`<div class="face">${P[old[0]]}</div><div class="face back"></div>`:`<div class="face">${P[nw[0]]}</div><div class="face back"></div>`;
+  }
+  book.appendChild(leaf);fit(book);
+  const from = (!spread&&dir<0)?-180:0, to = spread? (dir>0?-180:180) : (dir>0?-180:0);
+  leaf.animate([{transform:`rotateY(${from}deg)`},{transform:`rotateY(${to}deg)`}],{duration:750,easing:'cubic-bezier(.45,.05,.3,1)'}).onfinish=()=>{busy=false;render()};
+}
+function goTo(n){ if(n===idx) return; turn(n>idx?1:-1,n) }
+document.getElementById('next').onclick=()=>turn(1,stepNext());
+document.getElementById('prev').onclick=()=>turn(-1,stepPrev());
+document.getElementById('toc').onclick=()=>goTo(1);
+addEventListener('keydown',e=>{if(e.key==='ArrowRight')turn(1,stepNext());if(e.key==='ArrowLeft')turn(-1,stepPrev())});
+let sx=null,sy=null;
+book.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+book.addEventListener('touchend',e=>{if(sx==null)return;const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){dx<0?turn(1,stepNext()):turn(-1,stepPrev())}sx=null});
+let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{size();render()},120)});
+size();render();
+const gift=document.getElementById('gift'),bow=document.getElementById('bow');
+if(bow)bow.addEventListener('click',()=>{if(calm){gift.hidden=true;return}gift.classList.add('opening');setTimeout(()=>gift.classList.add('fade'),4200);setTimeout(()=>{gift.hidden=true},4700)});
+}
+</script>

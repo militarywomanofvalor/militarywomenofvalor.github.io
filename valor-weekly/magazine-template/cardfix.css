@@ -1,0 +1,8 @@
+/* the card that rises from the envelope: every line sized to the card so it always fits */
+.env{container-type:inline-size}
+.env .sheet{padding:5.5cqw 4cqw 0!important;place-items:start center!important}
+.env .sheet>span{gap:1.2cqw!important;width:100%}
+.env .sheet .wel{font-size:3.6cqw!important;line-height:1.2!important;color:#A3162B!important}
+.env .sheet .ttl{font-size:6.6cqw!important;line-height:1.1!important;white-space:nowrap;color:#A3162B!important}
+.env .sheet .tyfs{font-size:3.4cqw!important;line-height:1.25!important;white-space:nowrap;color:#A3162B!important}
+.env .sheet span small{font-size:3.1cqw!important;line-height:1.3!important;max-width:none!important;color:#A3162B!important}
