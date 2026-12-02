@@ -54,7 +54,7 @@ def story(ims,tag,title,body_el,lede='',cap=None):
         text(tag,title,body,cont=True); return
     if len(portrait)==2:
         (a1,b1,c1),(a2,b2,c2)=portrait
-        P('photo',f'<img class="full" src="{im(a1)}" alt="{H.escape(b1)}" style="object-position:{c1}"><img class="inset" src="{im(a2)}" alt="{H.escape(b2)}"><div class="cap"><p class="kick">{tag}</p><h2>{title}</h2></div>')
+        P('photo',f'<div class="duo2"><img src="{im(a1)}" alt="{H.escape(b1)}" style="object-position:50% 15%"><img src="{im(a2)}" alt="{H.escape(b2)}" style="object-position:50% 50%"></div><div class="cap"><p class="kick">{tag}</p><h2>{title}</h2></div>')
     else:
         rest=portrait
         if len(portrait)>=4: grid4(portrait[:4]); rest=portrait[4:]
@@ -101,7 +101,9 @@ duo=issue.select_one('section.duo'); dimg=duo.select_one('figure img'); dsa=(dim
 dt=duo.select_one('.eyebrow').get_text(); dh=duo.find('h3').get_text(); duo.select_one('.eyebrow').decompose(); duo.find('h3').decompose()
 story([dsa],dt,dh,duo.find('div'))
 who=issue.select_one('#who'); wt=who.select_one('.eyebrow').get_text(); wh=who.find('h3').get_text(); who.select_one('.eyebrow').decompose(); who.find('h3').decompose()
-text(wt,wh,inner(who.select_one('.whowrap')))
+ww=who.select_one('.whowrap'); head=ww.select_one('.whohead'); rows=ww.select('.whorow')
+text(wt,wh,inner(head)+inner(rows[0]))
+text(wt,'What We Do',inner(rows[1])+'<p class="webbtn"><a class="givebtn" href="https://www.militarywomenofvalor.org" target="_blank" rel="noopener">Visit Our Website</a></p>')
 join=issue.select_one('#join'); jt=join.select_one('.eyebrow').get_text(); jh=join.find('h3').get_text(); join.select_one('.eyebrow').decompose(); join.find('h3').decompose()
 share=issue.select_one('.sharebox'); thanks=issue.select_one('.thanks')
 text(jt,jh,inner(join)+'<hr>'+inner(share)+'<hr>'+inner(thanks))
@@ -116,7 +118,7 @@ for n,(k,h) in enumerate(allp[1:],1):
     if m and m.group(1) not in first_of: first_of[m.group(1)]=n if n%2 else n-1
 # photo caption pages carry h2 too, so the first hit is the opening page
 SEC=[('Sisterhood',['Sisterhood','Sister Check','Valor Sisters Corner','Giving','Travel']),
-('Style and Beauty',['Fashion','Beauty','Beauty by Rackelle','Valor Favorite Picks']),
+('Style and Beauty',['Fashion','The New Year’s Eve Lookbook','Beauty','Beauty by Rackelle','Valor Favorite Picks']),
 ('The Holiday Table',['Healthy Food','Gatherings']),
 ('Mind, Body and Spirit',['Self Care','Wellness','Faith','You Are Not Alone','Valor Book Club','Music']),
 ('Honor and Remembrance',['Remembrance','Honor Them','Salute','Safe and Merry']),
