@@ -22,10 +22,14 @@ def full(src,alt,pos,tag=None,title=None,cap=None):
     kk='' if title=='Beauty by Rackelle' else f'<p class="kick">{tag}</p>'
     c=f'<div class="cap">{kk}<h2>{title}</h2></div>' if title else ''
     fc=f'<p class="figcap">{cap}</p>' if cap else ''
-    P('photo',f'<img class="full" src="{im(src)}" alt="{H.escape(alt)}" style="object-position:{pos}">{fc}{c}')
+    fitc=' fit' if title in FIT else ''
+    if title in CAPTOP and c: c=c.replace('class="cap"','class="cap top"')
+    P('photo',f'<img class="full{fitc}" src="{im(src)}" alt="{H.escape(alt)}" style="object-position:{pos}">{fc}{c}')
 def grid4(lst):
     P('photo','<div class="g4">'+''.join(f'<img src="{im(a)}" alt="{H.escape(b)}" style="object-position:{c}">' for a,b,c in lst)+'</div>')
 NO_REPEAT={'Sisters Helping Sisters'}
+FIT={'A Sisters Vision Board Night'}
+CAPTOP={'Vibe by Adam Grant'}
 NO_QUOTE={'Remembering Pearl Harbor','Sisters Helping Sisters'}
 def text(tag,title,body,lede='',cont=False):
     kp=f'<p class="kick">{tag}</p>' if tag else ''
@@ -54,7 +58,7 @@ def story(ims,tag,title,body_el,lede='',cap=None):
         text(tag,title,body,cont=True); return
     if len(portrait)==2:
         (a1,b1,c1),(a2,b2,c2)=portrait
-        P('photo',f'<div class="duo2"><img src="{im(a1)}" alt="{H.escape(b1)}" style="object-position:50% 15%"><img src="{im(a2)}" alt="{H.escape(b2)}" style="object-position:50% 50%"></div><div class="cap"><p class="kick">{tag}</p><h2>{title}</h2></div>')
+        P('photo',f'<div class="duo2"><img src="{im(a1)}" alt="{H.escape(b1)}" style="object-position:50% 38%"><img src="{im(a2)}" alt="{H.escape(b2)}" style="object-position:50% 50%"></div><div class="cap"><p class="kick">{tag}</p><h2>{title}</h2></div>')
     else:
         rest=portrait
         if len(portrait)>=4: grid4(portrait[:4]); rest=portrait[4:]
