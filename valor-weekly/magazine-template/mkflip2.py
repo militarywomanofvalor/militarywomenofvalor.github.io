@@ -103,7 +103,14 @@ gd=give.find('div'); gt=gd.select_one('.eyebrow').get_text(); gh=gd.find('h3').g
 story([gsa],gt,gh,gd)
 duo=issue.select_one('section.duo'); dimg=duo.select_one('figure img'); dsa=(dimg['src'],dimg.get('alt',''),'50% 40%'); duo.select_one('figure').decompose()
 dt=duo.select_one('.eyebrow').get_text(); dh=duo.find('h3').get_text(); duo.select_one('.eyebrow').decompose(); duo.find('h3').decompose()
-story([dsa],dt,dh,duo.find('div'))
+dv=duo.find('div'); lis=dv.select('ul.cal > li'); note=dv.select_one('.calnote')
+toc.append((dh,dt))
+P('photo',f'<img class="full" src="{im(dsa[0])}" alt="{H.escape(dsa[1])}" style="object-position:{dsa[2]}"><div class="cap"><p class="kick">{dt}</p><h2>{dh}</h2></div>')
+CH=4
+chunks=[lis[i:i+CH] for i in range(0,len(lis),CH)]
+for ci,ch in enumerate(chunks):
+    body='<ul class="cal">'+''.join(str(x) for x in ch)+'</ul>'+(str(note) if ci==len(chunks)-1 and note else '')
+    text(dt,dh if ci==0 else dh,body,cont=ci>0)
 who=issue.select_one('#who'); wt=who.select_one('.eyebrow').get_text(); wh=who.find('h3').get_text(); who.select_one('.eyebrow').decompose(); who.find('h3').decompose()
 ww=who.select_one('.whowrap'); head=ww.select_one('.whohead'); rows=ww.select('.whorow')
 text(wt,wh,inner(head)+inner(rows[0]))
