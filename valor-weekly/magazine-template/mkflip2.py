@@ -26,12 +26,14 @@ def band(tag,title,cap=None):
 def full(src,alt,pos,tag=None,title=None,cap=None):
     fitc=' fit' if title in FIT else ''
     if title in FAMILY: pos=FAMILY[title]
+    if src in SRCPOS: pos=SRCPOS[src]
     P('photo',f'<div class="ph"><img class="full{fitc}" src="{im(src)}" alt="{H.escape(alt)}" style="object-position:{pos}"></div>'+band(tag,title,cap))
 def grid4(lst):
     P('photo','<div class="g4">'+''.join(f'<img src="{im(a)}" alt="{H.escape(b)}" style="object-position:{c}">' for a,b,c in lst)+'</div>')
 NO_REPEAT={'Sisters Helping Sisters'}
 FIT=set()
 FAMILY={'A Sisters Vision Board Night':'30% 25%'}
+SRCPOS={'img/e6-green-sequin.jpg':'0% 100%'}
 CAPTOP={'Vibe by Adam Grant'}
 NO_QUOTE={'Remembering Pearl Harbor','Sisters Helping Sisters'}
 def text(tag,title,body,lede='',cont=False):
@@ -61,7 +63,7 @@ def story(ims,tag,title,body_el,lede='',cap=None):
         text(tag,title,body,cont=True); return
     if len(portrait)==2:
         (a1,b1,c1),(a2,b2,c2)=portrait
-        P('photo',f'<div class="ph"><img class="full stack2" src="{im("img/e6-family-breakfast.jpg")}" alt="{H.escape(b1)} above {H.escape(b2)}"></div>'+band(tag,title))
+        P('photo',f'<div class="ph" style="background:url({im("img/e6-family-breakfast-bg.jpg")}) center/cover"><img class="full" src="{im("img/e6-family-breakfast.jpg")}" alt="{H.escape(b1)} above {H.escape(b2)}" style="object-fit:contain;background:transparent;filter:drop-shadow(0 0 18px rgba(0,0,0,.5))"></div>')
     else:
         rest=portrait
         if len(portrait)>=4: grid4(portrait[:4]); rest=portrait[4:]
