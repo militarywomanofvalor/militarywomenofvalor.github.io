@@ -27,13 +27,17 @@ def full(src,alt,pos,tag=None,title=None,cap=None):
     fitc=' fit' if title in FIT else ''
     if title in FAMILY: pos=FAMILY[title]
     if src in SRCPOS: pos=SRCPOS[src]
+    if src in WHOLE:
+        bgf=src.replace('.jpg','-bg.jpg')
+        P('photo',f'<div class="ph" style="background:url({im(bgf)}) center/cover"><img class="full" src="{im(src)}" alt="{H.escape(alt)}" style="object-fit:contain;background:transparent;filter:drop-shadow(0 0 18px rgba(0,0,0,.5))"></div>'+band(tag,title,cap)); return
     P('photo',f'<div class="ph"><img class="full{fitc}" src="{im(src)}" alt="{H.escape(alt)}" style="object-position:{pos}"></div>'+band(tag,title,cap))
 def grid4(lst):
     P('photo','<div class="g4">'+''.join(f'<img src="{im(a)}" alt="{H.escape(b)}" style="object-position:{c}">' for a,b,c in lst)+'</div>')
 NO_REPEAT={'Sisters Helping Sisters'}
 FIT=set()
 FAMILY={'A Sisters Vision Board Night':'30% 25%'}
-SRCPOS={'img/e6-green-sequin.jpg':'0% 100%'}
+SRCPOS={}
+WHOLE={'img/e6-green-sequin.jpg'}
 CAPTOP={'Vibe by Adam Grant'}
 NO_QUOTE={'Remembering Pearl Harbor','Sisters Helping Sisters'}
 def text(tag,title,body,lede='',cont=False):
