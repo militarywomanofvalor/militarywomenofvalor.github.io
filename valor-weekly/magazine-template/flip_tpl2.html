@@ -219,13 +219,15 @@ h2{font:700 clamp(26px,3.4vh,40px)/1.08 "Bodoni Moda",Didot,"Bodoni 72",Georgia,
 @media (max-width:600px){.hero-line{bottom:12%}.hero-line h2{font-size:30px}.barcode{width:64px;bottom:1.5%}}
 
 /* cover lines: narrow condensed type set in the dark space above her shoulders, clear of the gown */
-.cl{top:19%!important;max-width:23%!important;font-family:Oswald,"Arial Narrow",sans-serif}
-.cl p{font:500 max(14px,calc(var(--pw) * .036))/1.02 Oswald,"Arial Narrow",sans-serif!important;letter-spacing:.02em}
+.cl{top:27%!important;max-width:19%!important;font-family:Oswald,"Arial Narrow",sans-serif}
+.cl p{font:500 max(13px,calc(var(--pw) * .032))/1.02 Oswald,"Arial Narrow",sans-serif!important;letter-spacing:.02em}
 .cl span{font:400 max(9px,calc(var(--pw) * .016))/1.3 Oswald,"Arial Narrow",sans-serif!important;letter-spacing:.06em;margin:5px 0 14px!important}
-.cl .sm{font-size:max(11px,calc(var(--pw) * .026))!important}
+.cl .sm{font-size:max(11px,calc(var(--pw) * .026))!important;margin-bottom:12px!important}
 .cl-left{left:4%!important}
 .cl-right{right:4%!important}
 
+/* phone cover crop */
+@media (max-width:600px){.pg.cover .full{object-position:0% 0%!important}.cl-left{left:3%!important}.cl{top:30%!important}}
 @media (max-width:600px){.bar{gap:8px}.bar .music{width:44px;padding:0}#count{font-size:10px;text-align:center}.music span{display:none}.music{width:44px;padding:0;justify-content:center}.copy .recipe{grid-template-columns:1fr}.pg .inner{padding:22px 20px 54px}}
 @media (prefers-reduced-motion:reduce){.leaf{display:none}}
 </style>
