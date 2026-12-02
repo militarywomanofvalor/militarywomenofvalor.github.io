@@ -18,17 +18,20 @@ def dc(body):
     return ' dc' if f is not None and f.name=='p' and len(f.get_text())>140 else ''
 pages=[]
 def P(kind,h): pages.append((kind,h))
+def band(tag,title,cap=None):
+    if not title: return ''
+    kk='' if (title=='Beauty by Rackelle' or not tag) else f'<p class="kick">{tag}</p>'
+    cc=f'<p class="bcap">{cap}</p>' if cap else ''
+    return f'<div class="band">{cc}{kk}<h2>{title}</h2></div>'
 def full(src,alt,pos,tag=None,title=None,cap=None):
-    kk='' if title=='Beauty by Rackelle' else f'<p class="kick">{tag}</p>'
-    c=f'<div class="cap">{kk}<h2>{title}</h2></div>' if title else ''
-    fc=f'<p class="figcap">{cap}</p>' if cap else ''
     fitc=' fit' if title in FIT else ''
-    if title in CAPTOP and c: c=c.replace('class="cap"','class="cap top"')
-    P('photo',f'<img class="full{fitc}" src="{im(src)}" alt="{H.escape(alt)}" style="object-position:{pos}">{fc}{c}')
+    if title in FAMILY: pos=FAMILY[title]
+    P('photo',f'<div class="ph"><img class="full{fitc}" src="{im(src)}" alt="{H.escape(alt)}" style="object-position:{pos}"></div>'+band(tag,title,cap))
 def grid4(lst):
     P('photo','<div class="g4">'+''.join(f'<img src="{im(a)}" alt="{H.escape(b)}" style="object-position:{c}">' for a,b,c in lst)+'</div>')
 NO_REPEAT={'Sisters Helping Sisters'}
 FIT={'A Sisters Vision Board Night'}
+FAMILY={}
 CAPTOP={'Vibe by Adam Grant'}
 NO_QUOTE={'Remembering Pearl Harbor','Sisters Helping Sisters'}
 def text(tag,title,body,lede='',cont=False):
@@ -58,7 +61,7 @@ def story(ims,tag,title,body_el,lede='',cap=None):
         text(tag,title,body,cont=True); return
     if len(portrait)==2:
         (a1,b1,c1),(a2,b2,c2)=portrait
-        P('photo',f'<div class="duo2"><img src="{im(a1)}" alt="{H.escape(b1)}" style="object-position:50% 38%"><img src="{im(a2)}" alt="{H.escape(b2)}" style="object-position:50% 50%"></div><div class="cap"><p class="kick">{tag}</p><h2>{title}</h2></div>')
+        P('photo',f'<div class="ph duo2"><img class="top" src="{im(a1)}" alt="{H.escape(b1)}" style="object-position:50% 20%"><img src="{im(a2)}" alt="{H.escape(b2)}" style="object-position:50% 55%"></div>'+band(tag,title))
     else:
         rest=portrait
         if len(portrait)>=4: grid4(portrait[:4]); rest=portrait[4:]
@@ -105,7 +108,7 @@ duo=issue.select_one('section.duo'); dimg=duo.select_one('figure img'); dsa=(dim
 dt=duo.select_one('.eyebrow').get_text(); dh=duo.find('h3').get_text(); duo.select_one('.eyebrow').decompose(); duo.find('h3').decompose()
 dv=duo.find('div'); lis=dv.select('ul.cal > li'); note=dv.select_one('.calnote')
 toc.append((dh,dt))
-P('photo',f'<img class="full" src="{im(dsa[0])}" alt="{H.escape(dsa[1])}" style="object-position:{dsa[2]}"><div class="cap"><p class="kick">{dt}</p><h2>{dh}</h2></div>')
+P('photo',f'<div class="ph"><img class="full" src="{im(dsa[0])}" alt="{H.escape(dsa[1])}" style="object-position:{dsa[2]}"></div>'+band(dt,dh))
 CH=4
 chunks=[lis[i:i+CH] for i in range(0,len(lis),CH)]
 for ci,ch in enumerate(chunks):
