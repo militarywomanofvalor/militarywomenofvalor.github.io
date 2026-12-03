@@ -37,7 +37,7 @@ NO_REPEAT={'Sisters Helping Sisters'}
 FIT=set()
 FAMILY={'A Sisters Vision Board Night':'30% 25%'}
 SRCPOS={}
-WHOLE={'img/e6-green-sequin.jpg'}
+WHOLE={'img/e6-green-sequin.jpg','img/e6-mauve-sequin.jpg'}
 CAPTOP={'Vibe by Adam Grant'}
 NO_QUOTE={'Remembering Pearl Harbor','Sisters Helping Sisters'}
 def text(tag,title,body,lede='',cont=False):
